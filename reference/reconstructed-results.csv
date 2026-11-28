@@ -1,0 +1,217 @@
+Analysis,Scope,Measure,Value
+Coverage by Land,Baden-Württemberg,Named plans,90
+Coverage by Land,Baden-Württemberg,Later records,45
+Coverage by Land,Baden-Württemberg,Complete relevant act,18
+Coverage by Land,Baden-Württemberg,Relevant passage,47
+Coverage by Land,Bayern,Named plans,23
+Coverage by Land,Bayern,Later records,19
+Coverage by Land,Bayern,Complete relevant act,9
+Coverage by Land,Bayern,Relevant passage,19
+Coverage by Land,Brandenburg,Named plans,5
+Coverage by Land,Brandenburg,Later records,5
+Coverage by Land,Brandenburg,Complete relevant act,0
+Coverage by Land,Brandenburg,Relevant passage,5
+Coverage by Land,Hessen,Named plans,246
+Coverage by Land,Hessen,Later records,9
+Coverage by Land,Hessen,Complete relevant act,2
+Coverage by Land,Hessen,Relevant passage,6
+Coverage by Land,Mecklenburg-Vorpommern,Named plans,7
+Coverage by Land,Mecklenburg-Vorpommern,Later records,6
+Coverage by Land,Mecklenburg-Vorpommern,Complete relevant act,4
+Coverage by Land,Mecklenburg-Vorpommern,Relevant passage,5
+Coverage by Land,Niedersachsen,Named plans,7
+Coverage by Land,Niedersachsen,Later records,4
+Coverage by Land,Niedersachsen,Complete relevant act,4
+Coverage by Land,Niedersachsen,Relevant passage,4
+Coverage by Land,Nordrhein-Westfalen,Named plans,7
+Coverage by Land,Nordrhein-Westfalen,Later records,5
+Coverage by Land,Nordrhein-Westfalen,Complete relevant act,4
+Coverage by Land,Nordrhein-Westfalen,Relevant passage,5
+Coverage by Land,Rheinland-Pfalz,Named plans,51
+Coverage by Land,Rheinland-Pfalz,Later records,35
+Coverage by Land,Rheinland-Pfalz,Complete relevant act,17
+Coverage by Land,Rheinland-Pfalz,Relevant passage,41
+Coverage by Land,Saarland,Named plans,5
+Coverage by Land,Saarland,Later records,4
+Coverage by Land,Saarland,Complete relevant act,2
+Coverage by Land,Saarland,Relevant passage,4
+Coverage by Land,Sachsen,Named plans,22
+Coverage by Land,Sachsen,Later records,21
+Coverage by Land,Sachsen,Complete relevant act,17
+Coverage by Land,Sachsen,Relevant passage,22
+Coverage by Land,Sachsen-Anhalt,Named plans,5
+Coverage by Land,Sachsen-Anhalt,Later records,5
+Coverage by Land,Sachsen-Anhalt,Complete relevant act,1
+Coverage by Land,Sachsen-Anhalt,Relevant passage,5
+Coverage by Land,Schleswig-Holstein,Named plans,10
+Coverage by Land,Schleswig-Holstein,Later records,10
+Coverage by Land,Schleswig-Holstein,Complete relevant act,7
+Coverage by Land,Schleswig-Holstein,Relevant passage,10
+Coverage by Land,Thüringen,Named plans,2
+Coverage by Land,Thüringen,Later records,2
+Coverage by Land,Thüringen,Complete relevant act,2
+Coverage by Land,Thüringen,Relevant passage,2
+Bounded frames,Lübeck,Named sites,5
+Bounded frames,Lübeck,Eligible sites,5
+Bounded frames,Lübeck,Continuation observed,5
+Bounded frames,Lübeck,Adoption: lower bound,3
+Bounded frames,Lübeck,Adoption: upper bound,5
+Bounded frames,Lübeck,Effect: lower bound,2
+Bounded frames,Lübeck,Effect: upper bound,5
+Bounded frames,Mengen,Named sites,6
+Bounded frames,Mengen,Eligible sites,6
+Bounded frames,Mengen,Continuation observed,4
+Bounded frames,Mengen,Adoption: lower bound,2
+Bounded frames,Mengen,Adoption: upper bound,6
+Bounded frames,Mengen,Effect: lower bound,2
+Bounded frames,Mengen,Effect: upper bound,6
+Identity sensitivity,Mengen,Continued,4
+Identity sensitivity,Mengen,Adopted,2
+Identity sensitivity,Mengen,Legal effect,2
+Identity sensitivity,Mengen,Continued,3
+Identity sensitivity,Mengen,Adopted,1
+Identity sensitivity,Mengen,Legal effect,1
+Bounded frames,Struppen,Named sites,8
+Bounded frames,Struppen,Eligible sites,8
+Bounded frames,Struppen,Continuation observed,6
+Bounded frames,Struppen,Adoption: lower bound,1
+Bounded frames,Struppen,Adoption: upper bound,8
+Bounded frames,Struppen,Effect: lower bound,1
+Bounded frames,Struppen,Effect: upper bound,8
+Bounded frames,Großmaischeid,Named sites,4
+Bounded frames,Großmaischeid,Eligible sites,3
+Bounded frames,Großmaischeid,Continuation observed,2
+Bounded frames,Großmaischeid,Adoption: lower bound,0
+Bounded frames,Großmaischeid,Adoption: upper bound,3
+Bounded frames,Großmaischeid,Effect: lower bound,0
+Bounded frames,Großmaischeid,Effect: upper bound,3
+Identity sensitivity,Schweitenkirchen (five agenda sites),Continued,3
+Identity sensitivity,Schweitenkirchen (five agenda sites),Adopted,1
+Identity sensitivity,Schweitenkirchen (five agenda sites),Legal effect,1
+Identity sensitivity,Schweitenkirchen (five agenda sites),Continued,4
+Identity sensitivity,Schweitenkirchen (five agenda sites),Adopted,2
+Identity sensitivity,Schweitenkirchen (five agenda sites),Legal effect,2
+Lübeck capacity,Plans,adoption,3
+Lübeck capacity,Plans,adoption coverage,60.0
+Lübeck capacity,Planned dwellings,adoption,430
+Lübeck capacity,Planned dwellings,adoption coverage,85.31746
+Lübeck capacity,City affordability category,adoption,23
+Lübeck capacity,City affordability category,adoption coverage,54.761905
+Lübeck capacity,Plans,effect,2
+Lübeck capacity,Plans,effect coverage,40.0
+Lübeck capacity,Planned dwellings,effect,81
+Lübeck capacity,Planned dwellings,effect coverage,16.071429
+Lübeck capacity,City affordability category,effect,23
+Lübeck capacity,City affordability category,effect coverage,54.761905
+Capacity sensitivity,"2024 report, fixed principal weights",adopted coverage,85.31746
+Capacity sensitivity,"2024 report, fixed principal weights",effective coverage,16.071429
+Capacity sensitivity,2025 draft lower alternative,adopted coverage,81.5
+Capacity sensitivity,2025 draft lower alternative,effective coverage,20.25
+Capacity sensitivity,2025 draft upper alternative,adopted coverage,85.2
+Capacity sensitivity,2025 draft upper alternative,effective coverage,16.2
+Missing-outcome bounds,Plans,Adoption: lower,3
+Missing-outcome bounds,Plans,Adoption: lower share,60.0
+Missing-outcome bounds,Plans,Adoption: upper,5
+Missing-outcome bounds,Plans,Adoption: upper share,100.0
+Missing-outcome bounds,Plans,Effect: lower,2
+Missing-outcome bounds,Plans,Effect: lower share,40.0
+Missing-outcome bounds,Plans,Effect: upper,5
+Missing-outcome bounds,Plans,Effect: upper share,100.0
+Missing-outcome bounds,Plans,Adoption less effect: lower,0
+Missing-outcome bounds,Plans,Adoption less effect: lower share,0.0
+Missing-outcome bounds,Plans,Adoption less effect: upper,3
+Missing-outcome bounds,Plans,Adoption less effect: upper share,60.0
+Missing-outcome bounds,Planned dwellings,Adoption: lower,430
+Missing-outcome bounds,Planned dwellings,Adoption: lower share,85.31746
+Missing-outcome bounds,Planned dwellings,Adoption: upper,504
+Missing-outcome bounds,Planned dwellings,Adoption: upper share,100.0
+Missing-outcome bounds,Planned dwellings,Effect: lower,81
+Missing-outcome bounds,Planned dwellings,Effect: lower share,16.071429
+Missing-outcome bounds,Planned dwellings,Effect: upper,504
+Missing-outcome bounds,Planned dwellings,Effect: upper share,100.0
+Missing-outcome bounds,Planned dwellings,Adoption less effect: lower,0
+Missing-outcome bounds,Planned dwellings,Adoption less effect: lower share,0.0
+Missing-outcome bounds,Planned dwellings,Adoption less effect: upper,423
+Missing-outcome bounds,Planned dwellings,Adoption less effect: upper share,83.928571
+Missing-outcome bounds,City affordability category,Adoption: lower,23
+Missing-outcome bounds,City affordability category,Adoption: lower share,54.761905
+Missing-outcome bounds,City affordability category,Adoption: upper,42
+Missing-outcome bounds,City affordability category,Adoption: upper share,100.0
+Missing-outcome bounds,City affordability category,Effect: lower,23
+Missing-outcome bounds,City affordability category,Effect: lower share,54.761905
+Missing-outcome bounds,City affordability category,Effect: upper,42
+Missing-outcome bounds,City affordability category,Effect: upper share,100.0
+Missing-outcome bounds,City affordability category,Adoption less effect: lower,0
+Missing-outcome bounds,City affordability category,Adoption less effect: lower share,0.0
+Missing-outcome bounds,City affordability category,Adoption less effect: upper,19
+Missing-outcome bounds,City affordability category,Adoption less effect: upper share,45.238095
+Exact timing,19.03.00 Niendorf / Holzkoppel,Adoption to effect,102
+Exact timing,Falkenweg (Rosna),Adoption to effect,16
+Exact timing,Zeilstraße (Beuren),Adoption to effect,16
+Exact timing,68 Niederthann – Am alten Schulhaus,Adoption to effect,45
+Exact timing,03a Wohnhaus Röbeler Straße (Bollewick),Adoption to effect,67
+Exact timing,Waldstraße IV,Adoption to effect,575
+Exact timing,Geissenbitzen,Adoption to effect,50
+Exact timing,Kirchweg,Adoption to effect,70
+Exact timing,Am Schloss,Adoption to effect,24
+Exact timing,239 östlich der Dorfstraße in Siglfing,Adoption to effect,21
+Exact timing,Welzheimer Straße,Adoption to effect,7
+Exact timing,Waldblick,Adoption to effect,3
+Exact timing,"Gerolstein-Nord IV – Sandborn, 2. Änderung",Adoption to effect,30
+Exact timing,Westlich der Heeker Straße,Adoption to effect,193
+Exact timing,Nr. 9 Vor dem Hansmoor,Adoption to effect,8
+Exact timing,Oberer Auweg III,Adoption to effect,7
+Exact timing,Stadelfeld,Adoption to effect,127
+Exact timing,B-Plan Nr. 2 Westbrookweg,Adoption to effect,113
+Exact timing,VE 10 Kirchfeld,Adoption to effect,32
+Exact timing,"Nr. 4 Am Spateneisen (2. Bauabschnitt), Geismar",Adoption to effect,78
+Exact timing,Eschleweg-Kornstraße II,Adoption to effect,30
+Exact timing,Zwirgenäcker,Adoption to effect,30
+Exact timing,Halde (Eichen),Adoption to effect,30
+Exact timing,Gassenäcker (Ölkofen),Adoption to effect,30
+Commitment sequence,Bottenbach (Auf Kälblingen),Deferral to award,96
+Mengen calculation inputs,Falkenweg,Municipal potential,4.81
+Mengen calculation inputs,Falkenweg,Private potential,9.19
+Mengen calculation inputs,Falkenweg,Reserves,7.21
+Mengen calculation inputs,Falkenweg,Theoretical need,18.66
+Mengen assumptions,50.0% mobilization,Mobilizable area,13.01
+Mengen assumptions,50.0% mobilization,Residual need,5.65
+Mengen assumptions,70.0% mobilization,Mobilizable area,16.29
+Mengen assumptions,70.0% mobilization,Residual need,2.37
+Mengen assumptions,100% mobilization,Mobilizable area,21.21
+Mengen assumptions,100% mobilization,Residual need,-2.55
+Municipal survey,Rheinland-Pfalz,Planning authorities contacted,170
+Municipal survey,Rheinland-Pfalz,Responses,122
+Municipal survey,Rheinland-Pfalz,Municipalities covered,1450
+Municipal survey,Rheinland-Pfalz,Municipalities in Land,2301
+Municipal survey,Rheinland-Pfalz,Municipalities reporting use,394
+Municipal survey,Rheinland-Pfalz,Single-use municipalities,313
+Municipal survey,Rheinland-Pfalz,Repeat-use municipalities,81
+Municipal survey,Rheinland-Pfalz,Reported stopped procedures,124
+Municipal survey,Rheinland-Pfalz,Repeat-use procedures,184
+Municipal survey,Rheinland-Pfalz,Reported procedures,497
+Municipal survey,Rheinland-Pfalz,Repeat-use labels matched,25
+Register-based bounds,Plans,Adoption: lower,3
+Register-based bounds,Plans,Adoption: upper,5
+Register-based bounds,Plans,Effect: lower,2
+Register-based bounds,Plans,Effect: upper,4
+Register-based bounds,Plans,Adoption less effect: lower,1
+Register-based bounds,Plans,Adoption less effect: upper,3
+Register-based bounds,Planned dwellings,Adoption: lower,430
+Register-based bounds,Planned dwellings,Adoption: upper,504
+Register-based bounds,Planned dwellings,Effect: lower,81
+Register-based bounds,Planned dwellings,Effect: upper,155
+Register-based bounds,Planned dwellings,Adoption less effect: lower,349
+Register-based bounds,Planned dwellings,Adoption less effect: upper,423
+Register-based bounds,City affordability category,Adoption: lower,23
+Register-based bounds,City affordability category,Adoption: upper,42
+Register-based bounds,City affordability category,Effect: lower,23
+Register-based bounds,City affordability category,Effect: upper,42
+Register-based bounds,City affordability category,Adoption less effect: lower,0
+Register-based bounds,City affordability category,Adoption less effect: upper,19
+Exact timing,Börnkoppel,Adoption to effect,51
+Exact timing,Steinrader Damm / Schönböckener Hauptstraße,Adoption to effect,95
+Exact timing,An der Sandgrube,Adoption to effect,15
+Exact timing,Oben im Joch,Adoption to effect,2
+Capacity sensitivity,Exclude Bornkamp,Adoption,81
+Capacity sensitivity,Exclude Bornkamp,Effect,81

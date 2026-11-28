@@ -1,0 +1,23 @@
+Topic,Description
+Study,Land and housing commitments when planning procedures change: Evidence from Germany
+Observation period ends,"November 24, 2026"
+Keys,"P = named plan; C = judicial comparison; S = source; A = shared act. Event, case and observation codes link records within the data"
+Missingness,"Blank = unavailable, inapplicable or unrecorded; consult the column definition. Source silence applies to inspected material"
+Evidence categories,"Affirmative evidence, explicit contrary evidence, source silence and unavailable evidence"
+Units,EUR at the recorded financial stage. The city affordability category is included in planned dwellings. A public grant requires separate evidence.
+Plans,"480 candidates, 458 original §13b uses and 170 with later records."
+Plan sources,Dates and original sources; case-specific qualifications
+Decisions,430 dated observations: 423 on named plans and 7 on judicial comparisons. Shared act keys link observations.
+Land and resources,"80 land, environmental and resource observations; Financial decisions adds 10 records"
+Financial decisions,Ten observations. Two Bottenbach records concern the same offer.
+Comparisons,34 municipal sites and five judicial comparisons; 22 eligible sites in the four principal groups
+Case evidence,174 cases: 7 documented land-control obstacles; evidence on obstacles unavailable for the other 167
+Sources,"Source titles, dates, URLs, reading scope and passage locators"
+Capacity,Five Lübeck plans; fixed planned-capacity weights from the 2024 reference-year report published in 2025
+Results,"Summary calculations and sensitivity bounds (Supplementary Information, section S6)"
+Municipal survey,"81 repeat-use labels; zero = no named plan identified. Landtag Rheinland-Pfalz (2024), Drucksache 18/9269, p. 3 (S222)."
+Milestone flags,1 = documented; 0 = no confirmed later milestone. Continued includes reported intentions and resumed use of preserved plans. Adoption and effect concern new post-ruling acts; earlier operative status is recorded separately
+Later records,"At least one supported plan-specific observation after July 18, 2023 and through the cutoff, including proposals, drafts, screening, deliberations and legal decisions; distinct from a completed legal milestone"
+Scope and reading depth,Search-derived inventory with uneven geographic coverage; reading flags refer to specific inspected material
+Commitment histories,37 site and subject histories across 34 sites. Read alongside Development evidence. At some date 27 sites have affirmative evidence of a commitment or activity. This count describes documentary coverage.
+Development evidence,The same subject can have several kinds of evidence. The November 25 Dürnzhausen follow-up is outside the main cutoff and described separately in Supplementary Information.

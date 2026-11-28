@@ -1,0 +1,217 @@
+Analysis,Case or scenario,Measure,Value,Denominator,Unit,Basis,Source or table
+Coverage by Land,Baden-Württemberg,Named plans,90,,plans,,Table S1; Plans
+Coverage by Land,Baden-Württemberg,Later records,45,,plans,,Table S1; Plans
+Coverage by Land,Baden-Württemberg,Complete relevant act,18,,plans,,Table S1; Plans
+Coverage by Land,Baden-Württemberg,Relevant passage,47,,plans,,Table S1; Plans
+Coverage by Land,Bayern,Named plans,23,,plans,,Table S1; Plans
+Coverage by Land,Bayern,Later records,19,,plans,,Table S1; Plans
+Coverage by Land,Bayern,Complete relevant act,9,,plans,,Table S1; Plans
+Coverage by Land,Bayern,Relevant passage,19,,plans,,Table S1; Plans
+Coverage by Land,Brandenburg,Named plans,5,,plans,,Table S1; Plans
+Coverage by Land,Brandenburg,Later records,5,,plans,,Table S1; Plans
+Coverage by Land,Brandenburg,Complete relevant act,0,,plans,,Table S1; Plans
+Coverage by Land,Brandenburg,Relevant passage,5,,plans,,Table S1; Plans
+Coverage by Land,Hessen,Named plans,246,,plans,,Table S1; Plans
+Coverage by Land,Hessen,Later records,9,,plans,,Table S1; Plans
+Coverage by Land,Hessen,Complete relevant act,2,,plans,,Table S1; Plans
+Coverage by Land,Hessen,Relevant passage,6,,plans,,Table S1; Plans
+Coverage by Land,Mecklenburg-Vorpommern,Named plans,7,,plans,,Table S1; Plans
+Coverage by Land,Mecklenburg-Vorpommern,Later records,6,,plans,,Table S1; Plans
+Coverage by Land,Mecklenburg-Vorpommern,Complete relevant act,4,,plans,,Table S1; Plans
+Coverage by Land,Mecklenburg-Vorpommern,Relevant passage,5,,plans,,Table S1; Plans
+Coverage by Land,Niedersachsen,Named plans,7,,plans,,Table S1; Plans
+Coverage by Land,Niedersachsen,Later records,4,,plans,,Table S1; Plans
+Coverage by Land,Niedersachsen,Complete relevant act,4,,plans,,Table S1; Plans
+Coverage by Land,Niedersachsen,Relevant passage,4,,plans,,Table S1; Plans
+Coverage by Land,Nordrhein-Westfalen,Named plans,7,,plans,,Table S1; Plans
+Coverage by Land,Nordrhein-Westfalen,Later records,5,,plans,,Table S1; Plans
+Coverage by Land,Nordrhein-Westfalen,Complete relevant act,4,,plans,,Table S1; Plans
+Coverage by Land,Nordrhein-Westfalen,Relevant passage,5,,plans,,Table S1; Plans
+Coverage by Land,Rheinland-Pfalz,Named plans,51,,plans,,Table S1; Plans
+Coverage by Land,Rheinland-Pfalz,Later records,35,,plans,,Table S1; Plans
+Coverage by Land,Rheinland-Pfalz,Complete relevant act,17,,plans,,Table S1; Plans
+Coverage by Land,Rheinland-Pfalz,Relevant passage,41,,plans,,Table S1; Plans
+Coverage by Land,Saarland,Named plans,5,,plans,,Table S1; Plans
+Coverage by Land,Saarland,Later records,4,,plans,,Table S1; Plans
+Coverage by Land,Saarland,Complete relevant act,2,,plans,,Table S1; Plans
+Coverage by Land,Saarland,Relevant passage,4,,plans,,Table S1; Plans
+Coverage by Land,Sachsen,Named plans,22,,plans,,Table S1; Plans
+Coverage by Land,Sachsen,Later records,21,,plans,,Table S1; Plans
+Coverage by Land,Sachsen,Complete relevant act,17,,plans,,Table S1; Plans
+Coverage by Land,Sachsen,Relevant passage,22,,plans,,Table S1; Plans
+Coverage by Land,Sachsen-Anhalt,Named plans,5,,plans,,Table S1; Plans
+Coverage by Land,Sachsen-Anhalt,Later records,5,,plans,,Table S1; Plans
+Coverage by Land,Sachsen-Anhalt,Complete relevant act,1,,plans,,Table S1; Plans
+Coverage by Land,Sachsen-Anhalt,Relevant passage,5,,plans,,Table S1; Plans
+Coverage by Land,Schleswig-Holstein,Named plans,10,,plans,,Table S1; Plans
+Coverage by Land,Schleswig-Holstein,Later records,10,,plans,,Table S1; Plans
+Coverage by Land,Schleswig-Holstein,Complete relevant act,7,,plans,,Table S1; Plans
+Coverage by Land,Schleswig-Holstein,Relevant passage,10,,plans,,Table S1; Plans
+Coverage by Land,Thüringen,Named plans,2,,plans,,Table S1; Plans
+Coverage by Land,Thüringen,Later records,2,,plans,,Table S1; Plans
+Coverage by Land,Thüringen,Complete relevant act,2,,plans,,Table S1; Plans
+Coverage by Land,Thüringen,Relevant passage,2,,plans,,Table S1; Plans
+Bounded frames,Lübeck,Named sites,5,,sites,,Table 1; Comparisons
+Bounded frames,Lübeck,Eligible sites,5,,sites,,Table 1; Comparisons
+Bounded frames,Lübeck,Continuation observed,5,5,sites,,Table 1; Comparisons
+Bounded frames,Lübeck,Adoption: lower bound,3,5,sites,,Table 1; Comparisons
+Bounded frames,Lübeck,Adoption: upper bound,5,5,sites,,Table 1; Comparisons
+Bounded frames,Lübeck,Effect: lower bound,2,5,sites,,Table 1; Comparisons
+Bounded frames,Lübeck,Effect: upper bound,5,5,sites,,Table 1; Comparisons
+Bounded frames,Mengen,Named sites,6,,sites,,Table 1; Comparisons
+Bounded frames,Mengen,Eligible sites,6,,sites,,Table 1; Comparisons
+Bounded frames,Mengen,Continuation observed,4,6,sites,,Table 1; Comparisons
+Bounded frames,Mengen,Adoption: lower bound,2,6,sites,,Table 1; Comparisons
+Bounded frames,Mengen,Adoption: upper bound,6,6,sites,,Table 1; Comparisons
+Bounded frames,Mengen,Effect: lower bound,2,6,sites,,Table 1; Comparisons
+Bounded frames,Mengen,Effect: upper bound,6,6,sites,,Table 1; Comparisons
+Identity sensitivity,Mengen,Continued,4,6,sites,All eligible sites,Table S3; Comparisons
+Identity sensitivity,Mengen,Adopted,2,6,sites,All eligible sites,Table S3; Comparisons
+Identity sensitivity,Mengen,Legal effect,2,6,sites,All eligible sites,Table S3; Comparisons
+Identity sensitivity,Mengen,Continued,3,5,sites,Falkenweg link excluded,Table S3; Comparisons
+Identity sensitivity,Mengen,Adopted,1,5,sites,Falkenweg link excluded,Table S3; Comparisons
+Identity sensitivity,Mengen,Legal effect,1,5,sites,Falkenweg link excluded,Table S3; Comparisons
+Bounded frames,Struppen,Named sites,8,,sites,,Table 1; Comparisons
+Bounded frames,Struppen,Eligible sites,8,,sites,,Table 1; Comparisons
+Bounded frames,Struppen,Continuation observed,6,8,sites,,Table 1; Comparisons
+Bounded frames,Struppen,Adoption: lower bound,1,8,sites,,Table 1; Comparisons
+Bounded frames,Struppen,Adoption: upper bound,8,8,sites,,Table 1; Comparisons
+Bounded frames,Struppen,Effect: lower bound,1,8,sites,,Table 1; Comparisons
+Bounded frames,Struppen,Effect: upper bound,8,8,sites,,Table 1; Comparisons
+Bounded frames,Großmaischeid,Named sites,4,,sites,,Table 1; Comparisons
+Bounded frames,Großmaischeid,Eligible sites,3,,sites,,Table 1; Comparisons
+Bounded frames,Großmaischeid,Continuation observed,2,3,sites,,Table 1; Comparisons
+Bounded frames,Großmaischeid,Adoption: lower bound,0,3,sites,,Table 1; Comparisons
+Bounded frames,Großmaischeid,Adoption: upper bound,3,3,sites,,Table 1; Comparisons
+Bounded frames,Großmaischeid,Effect: lower bound,0,3,sites,,Table 1; Comparisons
+Bounded frames,Großmaischeid,Effect: upper bound,3,3,sites,,Table 1; Comparisons
+Identity sensitivity,Schweitenkirchen (five agenda sites),Continued,3,5,sites,Confirmed successor identity,Table S3; Comparisons
+Identity sensitivity,Schweitenkirchen (five agenda sites),Adopted,1,5,sites,Confirmed successor identity,Table S3; Comparisons
+Identity sensitivity,Schweitenkirchen (five agenda sites),Legal effect,1,5,sites,Confirmed successor identity,Table S3; Comparisons
+Identity sensitivity,Schweitenkirchen (five agenda sites),Continued,4,5,sites,Uncertain Giegenhausen successor included,Table S3; Comparisons
+Identity sensitivity,Schweitenkirchen (five agenda sites),Adopted,2,5,sites,Uncertain Giegenhausen successor included,Table S3; Comparisons
+Identity sensitivity,Schweitenkirchen (five agenda sites),Legal effect,2,5,sites,Uncertain Giegenhausen successor included,Table S3; Comparisons
+Lübeck capacity,Plans,adoption,3,5,count,Fixed report weights,Table 2; Capacity
+Lübeck capacity,Plans,adoption coverage,60,,%,Fixed report weights,Table 2; Capacity
+Lübeck capacity,Planned dwellings,adoption,430,504,count,Fixed report weights,Table 2; Capacity
+Lübeck capacity,Planned dwellings,adoption coverage,85.31746,,%,Fixed report weights,Table 2; Capacity
+Lübeck capacity,City affordability category,adoption,23,42,count,Fixed report weights,Table 2; Capacity
+Lübeck capacity,City affordability category,adoption coverage,54.761905,,%,Fixed report weights,Table 2; Capacity
+Lübeck capacity,Plans,effect,2,5,count,Fixed report weights,Table 2; Capacity
+Lübeck capacity,Plans,effect coverage,40,,%,Fixed report weights,Table 2; Capacity
+Lübeck capacity,Planned dwellings,effect,81,504,count,Fixed report weights,Table 2; Capacity
+Lübeck capacity,Planned dwellings,effect coverage,16.071429,,%,Fixed report weights,Table 2; Capacity
+Lübeck capacity,City affordability category,effect,23,42,count,Fixed report weights,Table 2; Capacity
+Lübeck capacity,City affordability category,effect coverage,54.761905,,%,Fixed report weights,Table 2; Capacity
+Capacity sensitivity,"2024 report, fixed principal weights",adopted coverage,85.31746,504,%,430 dwellings at the documented milestone; Bornkamp = 349; other weights and milestones fixed,S245
+Capacity sensitivity,"2024 report, fixed principal weights",effective coverage,16.071429,504,%,81 dwellings at the documented milestone; Bornkamp = 349; other weights and milestones fixed,S245
+Capacity sensitivity,2025 draft lower alternative,adopted coverage,81.5,400,%,326 dwellings at the documented milestone; Bornkamp = 245; other weights and milestones fixed,S247
+Capacity sensitivity,2025 draft lower alternative,effective coverage,20.25,400,%,81 dwellings at the documented milestone; Bornkamp = 245; other weights and milestones fixed,S247
+Capacity sensitivity,2025 draft upper alternative,adopted coverage,85.2,500,%,426 dwellings at the documented milestone; Bornkamp = 345; other weights and milestones fixed,S247
+Capacity sensitivity,2025 draft upper alternative,effective coverage,16.2,500,%,81 dwellings at the documented milestone; Bornkamp = 345; other weights and milestones fixed,S247
+Missing-outcome bounds,Plans,Adoption: lower,3,5,count,18 nested scenarios (SI S6),SI S6; Capacity
+Missing-outcome bounds,Plans,Adoption: lower share,60,5,%,Compatible assignments of unknown outcomes; legal effect requires adoption,SI S6; Capacity
+Missing-outcome bounds,Plans,Adoption: upper,5,5,count,18 nested scenarios (SI S6),SI S6; Capacity
+Missing-outcome bounds,Plans,Adoption: upper share,100,5,%,Compatible assignments of unknown outcomes; legal effect requires adoption,SI S6; Capacity
+Missing-outcome bounds,Plans,Effect: lower,2,5,count,18 nested scenarios (SI S6),SI S6; Capacity
+Missing-outcome bounds,Plans,Effect: lower share,40,5,%,Compatible assignments of unknown outcomes; legal effect requires adoption,SI S6; Capacity
+Missing-outcome bounds,Plans,Effect: upper,5,5,count,18 nested scenarios (SI S6),SI S6; Capacity
+Missing-outcome bounds,Plans,Effect: upper share,100,5,%,Compatible assignments of unknown outcomes; legal effect requires adoption,SI S6; Capacity
+Missing-outcome bounds,Plans,Adoption less effect: lower,0,5,count,18 nested scenarios (SI S6),SI S6; Capacity
+Missing-outcome bounds,Plans,Adoption less effect: lower share,0,5,pp,Compatible assignments of unknown outcomes; legal effect requires adoption,SI S6; Capacity
+Missing-outcome bounds,Plans,Adoption less effect: upper,3,5,count,18 nested scenarios (SI S6),SI S6; Capacity
+Missing-outcome bounds,Plans,Adoption less effect: upper share,60,5,pp,Compatible assignments of unknown outcomes; legal effect requires adoption,SI S6; Capacity
+Missing-outcome bounds,Planned dwellings,Adoption: lower,430,504,count,18 nested scenarios (SI S6),SI S6; Capacity
+Missing-outcome bounds,Planned dwellings,Adoption: lower share,85.31746,504,%,Compatible assignments of unknown outcomes; legal effect requires adoption,SI S6; Capacity
+Missing-outcome bounds,Planned dwellings,Adoption: upper,504,504,count,18 nested scenarios (SI S6),SI S6; Capacity
+Missing-outcome bounds,Planned dwellings,Adoption: upper share,100,504,%,Compatible assignments of unknown outcomes; legal effect requires adoption,SI S6; Capacity
+Missing-outcome bounds,Planned dwellings,Effect: lower,81,504,count,18 nested scenarios (SI S6),SI S6; Capacity
+Missing-outcome bounds,Planned dwellings,Effect: lower share,16.071429,504,%,Compatible assignments of unknown outcomes; legal effect requires adoption,SI S6; Capacity
+Missing-outcome bounds,Planned dwellings,Effect: upper,504,504,count,18 nested scenarios (SI S6),SI S6; Capacity
+Missing-outcome bounds,Planned dwellings,Effect: upper share,100,504,%,Compatible assignments of unknown outcomes; legal effect requires adoption,SI S6; Capacity
+Missing-outcome bounds,Planned dwellings,Adoption less effect: lower,0,504,count,18 nested scenarios (SI S6),SI S6; Capacity
+Missing-outcome bounds,Planned dwellings,Adoption less effect: lower share,0,504,pp,Compatible assignments of unknown outcomes; legal effect requires adoption,SI S6; Capacity
+Missing-outcome bounds,Planned dwellings,Adoption less effect: upper,423,504,count,18 nested scenarios (SI S6),SI S6; Capacity
+Missing-outcome bounds,Planned dwellings,Adoption less effect: upper share,83.928571,504,pp,Compatible assignments of unknown outcomes; legal effect requires adoption,SI S6; Capacity
+Missing-outcome bounds,City affordability category,Adoption: lower,23,42,count,18 nested scenarios (SI S6),SI S6; Capacity
+Missing-outcome bounds,City affordability category,Adoption: lower share,54.761905,42,%,Compatible assignments of unknown outcomes; legal effect requires adoption,SI S6; Capacity
+Missing-outcome bounds,City affordability category,Adoption: upper,42,42,count,18 nested scenarios (SI S6),SI S6; Capacity
+Missing-outcome bounds,City affordability category,Adoption: upper share,100,42,%,Compatible assignments of unknown outcomes; legal effect requires adoption,SI S6; Capacity
+Missing-outcome bounds,City affordability category,Effect: lower,23,42,count,18 nested scenarios (SI S6),SI S6; Capacity
+Missing-outcome bounds,City affordability category,Effect: lower share,54.761905,42,%,Compatible assignments of unknown outcomes; legal effect requires adoption,SI S6; Capacity
+Missing-outcome bounds,City affordability category,Effect: upper,42,42,count,18 nested scenarios (SI S6),SI S6; Capacity
+Missing-outcome bounds,City affordability category,Effect: upper share,100,42,%,Compatible assignments of unknown outcomes; legal effect requires adoption,SI S6; Capacity
+Missing-outcome bounds,City affordability category,Adoption less effect: lower,0,42,count,18 nested scenarios (SI S6),SI S6; Capacity
+Missing-outcome bounds,City affordability category,Adoption less effect: lower share,0,42,pp,Compatible assignments of unknown outcomes; legal effect requires adoption,SI S6; Capacity
+Missing-outcome bounds,City affordability category,Adoption less effect: upper,19,42,count,18 nested scenarios (SI S6),SI S6; Capacity
+Missing-outcome bounds,City affordability category,Adoption less effect: upper share,45.238095,42,pp,Compatible assignments of unknown outcomes; legal effect requires adoption,SI S6; Capacity
+Exact timing,19.03.00 Niendorf / Holzkoppel,Adoption to effect,102,,days,"March 10, 2025 minus November 28, 2024; exact paired dates",Table S2; Decisions
+Exact timing,Falkenweg (Rosna),Adoption to effect,16,,days,"December 12, 2024 minus November 26, 2024; exact paired dates",Table S2; Decisions
+Exact timing,Zeilstraße (Beuren),Adoption to effect,16,,days,"December 12, 2024 minus November 26, 2024; exact paired dates",Table S2; Decisions
+Exact timing,68 Niederthann – Am alten Schulhaus,Adoption to effect,45,,days,"January 2, 2026 minus November 18, 2025; exact paired dates",Table S2; Decisions
+Exact timing,03a Wohnhaus Röbeler Straße (Bollewick),Adoption to effect,67,,days,"Successor 03a; November 10 minus September 4, 2024",Table S2; Decisions
+Exact timing,Waldstraße IV,Adoption to effect,575,,days,"July 15, 2026 minus December 17, 2024",Table S2; Decisions
+Exact timing,Geissenbitzen,Adoption to effect,50,,days,2025-01-31 minus 2024-12-12; exact paired dates,Table S2; Decisions
+Exact timing,Kirchweg,Adoption to effect,70,,days,2024-08-15 minus 2024-06-06; exact paired dates,Table S2; Decisions
+Exact timing,Am Schloss,Adoption to effect,24,,days,,Table S2; Plan sources
+Exact timing,239 östlich der Dorfstraße in Siglfing,Adoption to effect,21,,days,,Table S2; Plan sources
+Exact timing,Welzheimer Straße,Adoption to effect,7,,days,,Table S2; Plan sources
+Exact timing,Waldblick,Adoption to effect,3,,days,,Table S2; Plan sources
+Exact timing,"Gerolstein-Nord IV – Sandborn, 2. Änderung",Adoption to effect,30,,days,,Table S2; Plan sources
+Exact timing,Westlich der Heeker Straße,Adoption to effect,193,,days,,Table S2; Plan sources
+Exact timing,Nr. 9 Vor dem Hansmoor,Adoption to effect,8,,days,,Table S2; Plan sources
+Exact timing,Oberer Auweg III,Adoption to effect,7,,days,,Table S2; Plan sources
+Exact timing,Stadelfeld,Adoption to effect,127,,days,,Table S2; Plan sources
+Exact timing,B-Plan Nr. 2 Westbrookweg,Adoption to effect,113,,days,,Table S2; Plan sources
+Exact timing,VE 10 Kirchfeld,Adoption to effect,32,,days,,Table S2; Plan sources
+Exact timing,"Nr. 4 Am Spateneisen (2. Bauabschnitt), Geismar",Adoption to effect,78,,days,,Table S2; Plan sources
+Exact timing,Eschleweg-Kornstraße II,Adoption to effect,30,,days,,Table S2; Plan sources
+Exact timing,Zwirgenäcker,Adoption to effect,30,,days,,Table S2; Plan sources
+Exact timing,Halde (Eichen),Adoption to effect,30,,days,,Table S2; Plan sources
+Exact timing,Gassenäcker (Ölkofen),Adoption to effect,30,,days,,Table S2; Plan sources
+Commitment sequence,Bottenbach (Auf Kälblingen),Deferral to award,96,,days,"December 17 minus September 12, 2024; interval between deferral and award of the same offer",MEV0047 / MEV0086
+Mengen calculation inputs,Falkenweg,Municipal potential,4.81,,ha,Residual = 18.66 − [4.81 + m × (9.19 + 7.21)],"Mengen (2024c, pp. 29–31)"
+Mengen calculation inputs,Falkenweg,Private potential,9.19,,ha,Residual = 18.66 − [4.81 + m × (9.19 + 7.21)],"Mengen (2024c, pp. 29–31)"
+Mengen calculation inputs,Falkenweg,Reserves,7.21,,ha,Residual = 18.66 − [4.81 + m × (9.19 + 7.21)],"Mengen (2024c, pp. 29–31)"
+Mengen calculation inputs,Falkenweg,Theoretical need,18.66,,ha,Residual = 18.66 − [4.81 + m × (9.19 + 7.21)],"Mengen (2024c, pp. 29–31)"
+Mengen assumptions,50.0% mobilization,Mobilizable area,13.01,,ha,Sensitivity of the municipality’s land-need calculation to assumed availability,S191 pp.29–31
+Mengen assumptions,50.0% mobilization,Residual need,5.65,,ha,Sensitivity of the municipality’s land-need calculation to assumed availability,S191 pp.29–31
+Mengen assumptions,70.0% mobilization,Mobilizable area,16.29,,ha,Sensitivity of the municipality’s land-need calculation to assumed availability,S191 pp.29–31
+Mengen assumptions,70.0% mobilization,Residual need,2.37,,ha,Sensitivity of the municipality’s land-need calculation to assumed availability,S191 pp.29–31
+Mengen assumptions,100% mobilization,Mobilizable area,21.21,,ha,Sensitivity of the municipality’s land-need calculation to assumed availability,S191 pp.29–31
+Mengen assumptions,100% mobilization,Residual need,-2.55,,ha,Sensitivity of the municipality’s land-need calculation to assumed availability,S191 pp.29–31
+Municipal survey,Rheinland-Pfalz,Planning authorities contacted,170,,count,,"Landtag Rheinland-Pfalz (2024, pp. 1–4)"
+Municipal survey,Rheinland-Pfalz,Responses,122,,count,,"Landtag Rheinland-Pfalz (2024, pp. 1–4)"
+Municipal survey,Rheinland-Pfalz,Municipalities covered,1450,,count,,"Landtag Rheinland-Pfalz (2024, pp. 1–4)"
+Municipal survey,Rheinland-Pfalz,Municipalities in Land,2301,,count,,"Landtag Rheinland-Pfalz (2024, pp. 1–4)"
+Municipal survey,Rheinland-Pfalz,Municipalities reporting use,394,,count,,"Landtag Rheinland-Pfalz (2024, pp. 1–4)"
+Municipal survey,Rheinland-Pfalz,Single-use municipalities,313,,count,,"Landtag Rheinland-Pfalz (2024, pp. 1–4)"
+Municipal survey,Rheinland-Pfalz,Repeat-use municipalities,81,,count,,"Landtag Rheinland-Pfalz (2024, pp. 1–4)"
+Municipal survey,Rheinland-Pfalz,Reported stopped procedures,124,,count,,"Landtag Rheinland-Pfalz (2024, pp. 1–4)"
+Municipal survey,Rheinland-Pfalz,Repeat-use procedures,184,,count,,"Landtag Rheinland-Pfalz (2024, pp. 1–4)"
+Municipal survey,Rheinland-Pfalz,Reported procedures,497,,count,,"Landtag Rheinland-Pfalz (2024, pp. 1–4)"
+Municipal survey,Rheinland-Pfalz,Repeat-use labels matched,25,,count,,"Municipal survey; Plans; Landtag Rheinland-Pfalz (2024, p. 3)"
+Register-based bounds,Plans,Adoption: lower,3,5,plans,Bornkamp register describes cutoff,SI S6; Capacity; Lübeck (n.d.)
+Register-based bounds,Plans,Adoption: upper,5,5,plans,Bornkamp register describes cutoff,SI S6; Capacity; Lübeck (n.d.)
+Register-based bounds,Plans,Effect: lower,2,5,plans,Bornkamp register describes cutoff,SI S6; Capacity; Lübeck (n.d.)
+Register-based bounds,Plans,Effect: upper,4,5,plans,Bornkamp register describes cutoff,SI S6; Capacity; Lübeck (n.d.)
+Register-based bounds,Plans,Adoption less effect: lower,1,5,plans,Bornkamp register describes cutoff,SI S6; Capacity; Lübeck (n.d.)
+Register-based bounds,Plans,Adoption less effect: upper,3,5,plans,Bornkamp register describes cutoff,SI S6; Capacity; Lübeck (n.d.)
+Register-based bounds,Planned dwellings,Adoption: lower,430,504,units,Bornkamp register describes cutoff,SI S6; Capacity; Lübeck (n.d.)
+Register-based bounds,Planned dwellings,Adoption: upper,504,504,units,Bornkamp register describes cutoff,SI S6; Capacity; Lübeck (n.d.)
+Register-based bounds,Planned dwellings,Effect: lower,81,504,units,Bornkamp register describes cutoff,SI S6; Capacity; Lübeck (n.d.)
+Register-based bounds,Planned dwellings,Effect: upper,155,504,units,Bornkamp register describes cutoff,SI S6; Capacity; Lübeck (n.d.)
+Register-based bounds,Planned dwellings,Adoption less effect: lower,349,504,units,Bornkamp register describes cutoff,SI S6; Capacity; Lübeck (n.d.)
+Register-based bounds,Planned dwellings,Adoption less effect: upper,423,504,units,Bornkamp register describes cutoff,SI S6; Capacity; Lübeck (n.d.)
+Register-based bounds,City affordability category,Adoption: lower,23,42,units,Bornkamp register describes cutoff,SI S6; Capacity; Lübeck (n.d.)
+Register-based bounds,City affordability category,Adoption: upper,42,42,units,Bornkamp register describes cutoff,SI S6; Capacity; Lübeck (n.d.)
+Register-based bounds,City affordability category,Effect: lower,23,42,units,Bornkamp register describes cutoff,SI S6; Capacity; Lübeck (n.d.)
+Register-based bounds,City affordability category,Effect: upper,42,42,units,Bornkamp register describes cutoff,SI S6; Capacity; Lübeck (n.d.)
+Register-based bounds,City affordability category,Adoption less effect: lower,0,42,units,Bornkamp register describes cutoff,SI S6; Capacity; Lübeck (n.d.)
+Register-based bounds,City affordability category,Adoption less effect: upper,19,42,units,Bornkamp register describes cutoff,SI S6; Capacity; Lübeck (n.d.)
+Exact timing,Börnkoppel,Adoption to effect,51,,days,Ordinance and dated gazette. Printed effect clause overrides any inference from folder date.,Table S2; Plan sources
+Exact timing,Steinrader Damm / Schönböckener Hauptstraße,Adoption to effect,95,,days,"Certified plan, note 14. Website posting coincides with effect.",Table S2; Plan sources
+Exact timing,An der Sandgrube,Adoption to effect,15,,days,Separate local building regulations and plan adopted in one meeting. Operative text provides effect on notice.,Table S2; Plan sources
+Exact timing,Oben im Joch,Adoption to effect,2,,days,Original notice specifies §215a. District gazette independently confirms both dates.,Table S2; Plan sources
+Capacity sensitivity,Exclude Bornkamp,Adoption,81,155,dwellings,Identical numerator and denominator at both milestones,Capacity
+Capacity sensitivity,Exclude Bornkamp,Effect,81,155,dwellings,Identical numerator and denominator at both milestones,Capacity

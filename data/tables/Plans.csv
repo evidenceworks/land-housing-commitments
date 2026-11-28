@@ -1,0 +1,481 @@
+Plan ID,Case key,Land,Municipality,Plan,Original-route evidence,Original stage,Latest recorded stage,Later record (1/0),Latest observation date,Complete act (1/0),Relevant passage (1/0)
+P001,I1,Baden-Württemberg,Gaiberg,Oberer Kittel/Wüstes Stück,Original §13b use documented directly,Promulgated; subsequently challenged and amended,Section 34 consent with constraint,1,2026-04-22,1,1
+P002,I2,Baden-Württemberg,Schönbrunn,Im Viertel III,Original §13b use documented directly,Original plan promulgated,Promulgation,1,2024-06-13,1,1
+P003,I3,Thüringen,Amt Wachsenburg,Molsdorfer Straße II,Original §13b use documented directly,Original publication,Final promulgation,1,2025-06-05,1,1
+P004,I4,Mecklenburg-Vorpommern,Stralsund,B21 Wohngebiet nördlich der Hermann-Burmeister-Straße,Original §13b use documented directly,Original publication,Republication with retroactive effect,1,2024-12-18,1,1
+P005,I5,Mecklenburg-Vorpommern,Stralsund,B66 Wohngebiet westlich vom Voigdehäger Teich,Original §13b use documented directly,Original publication,Republication with retroactive effect,1,2024-12-18,1,1
+P006,I6,Mecklenburg-Vorpommern,Stralsund,Kleiner Wiesenweg (B-Plan number unconfirmed),Original §13b use documented directly,Unknown,Nonrepair declared,1,2024-11-07,0,0
+P007,I7,Baden-Württemberg,Ludwigsburg,Sonnenberg Süd-West BA2,Original §13b use documented directly,Original initiation,Adoption,1,2025-12-17,1,1
+P008,I8,Baden-Württemberg,Ludwigsburg,Lauffenstraße Nord,Original §13b use documented directly,Unknown,Municipal review,1,2023-08-03,1,1
+P009,I9,Bayern,Sulzemoos,Am Selacher Weg Nr. 2,Original §13b use documented directly,Unknown,Failed repair,1,2025-05-12,0,1
+P010,I14,Baden-Württemberg,Adelsheim,Steinäcker rechts,Original §13b use documented directly,Unknown,Marketing reopened,1,2024-06-01,1,1
+P011,I15,Baden-Württemberg,Sachsenheim,Birkenfeld,Candidate only,Unknown,Unknown,0,,0,0
+P012,I16,Baden-Württemberg,Binau,Bodenfeld,Original §13b use documented directly,Unknown,Reported effectiveness,1,2024-11-07,0,1
+P013,I17,Baden-Württemberg,Buchen (Odenwald),Steinmäuerle,Original §13b use documented directly,Original initiation,Notice of legal effect,1,2024-12,0,1
+P014,I18,Baden-Württemberg,Buchen (Odenwald),Nussbaum,Original §13b use documented directly,Original initiation,Notice of legal effect,1,2024-12-02,0,1
+P015,I19,Baden-Württemberg,Weingarten,Köpfinger Straße (BP 166),Candidate only,Unknown,Unknown,0,,0,0
+P016,I20,Baden-Württemberg,Tettnang,Jahnstraße Nord,Original §13b use documented directly,District consultation recorded by 2021-01-27,Publication notice,1,2025-05-07,0,0
+P017,I21,Baden-Württemberg,Hohentengen,Gassenäcker (Ölkofen),Original §13b use documented directly,Unknown,Effective notice,1,2025-01-17,1,1
+P018,I22,Baden-Württemberg,Ostrach,Waldblick,Original §13b use documented directly,Original initiation,Legal effect documented,1,2024-12-12,1,1
+P019,I23,Baden-Württemberg,Bad Bellingen,Rheinstraße Nord,Candidate only,Unknown,Unknown,0,,0,0
+P020,I24,Baden-Württemberg,Wilhelmsdorf,Kreuzäcker III,Candidate only,Unknown,Unknown,0,,0,0
+P021,I25,Baden-Württemberg,Neuried,Kalabrich - Ost,Original §13b use documented directly,Unknown,Draft,1,2024-09-06,0,1
+P022,I26,Baden-Württemberg,Weinheim,Kohlklinge,Original §13b use documented directly,Unknown,Conversion,1,2024-04-17,1,1
+P023,I27,Baden-Württemberg,Geislingen,Nebenwiesle,Original §13b use documented directly,Unknown,Conversion,1,2024-03,0,1
+P024,I28,Baden-Württemberg,Geislingen,Obere Breite,Original §13b use documented directly,Unknown,Conversion,1,2024-03,0,1
+P025,I29,Baden-Württemberg,Riedlingen,Zehntscheueräcker 4,Candidate only,Unknown,Unknown,0,,0,0
+P026,I30,Baden-Württemberg,Kaisersbach,Welzheimer Straße,Original §13b use documented directly,Pending,Legal effect documented,1,2024-11-21,0,1
+P027,I31,Baden-Württemberg,Schöntal,Schaf IV,Original §13b use documented directly,Unknown,Conversion,1,2025-01-29,0,0
+P028,I32,Baden-Württemberg,Schöntal,Innere Au III,Original §13b use documented directly,Unknown,Reinitiation intended,1,2025-07-24,1,1
+P029,I33,Baden-Württemberg,Herbolzheim,Schörlinsmatten III,Original §13b use documented directly,Unknown,Draft exhibition,1,2026-04-23,1,1
+P030,I34,Baden-Württemberg,Wolpertswende,Am Felsenbädle - Bauabschnitt 1,Candidate only,Unknown,Ordinary reinitiation,1,2023-09-25,0,0
+P031,I35,Baden-Württemberg,Wolpertswende,Am Felsenbädle - Bauabschnitt 1A,Candidate only,Unknown,Unknown,0,,0,0
+P032,I36,Baden-Württemberg,Neckargerach,Gehrnweg,Original §13b use documented directly,Inventory baseline,Unknown,0,,0,1
+P033,I37,Baden-Württemberg,Neckargerach,Kirchhofweg,Original §13b use documented directly,Inventory baseline,Unknown,0,,0,1
+P034,I38,Baden-Württemberg,Waldbrunn,Wagenweg,Original §13b use documented directly,Inventory baseline,Unknown,0,,0,1
+P035,I39,Baden-Württemberg,Waldbrunn,Wilhelmstraße Erweiterung,Original §13b use documented directly,Inventory baseline,Unknown,0,,0,1
+P036,I40,Baden-Württemberg,Waldbrunn,Auf der Höhe,Original §13b use documented directly,Inventory baseline,Unknown,0,,0,1
+P037,I41,Baden-Württemberg,Waldbrunn,Birken,Original §13b use documented directly,Inventory baseline,Unknown,0,,0,1
+P038,I42,Baden-Württemberg,Waldbrunn,Brühlstraße,Original §13b use documented directly,Inventory baseline,Unknown,0,,0,1
+P039,I43,Sachsen,Bad Gottleuba-Berggießhübel,Karlsleite 2,Original §13b use documented directly,Unknown,Initial completion,1,2024-12-12,0,1
+P040,I44,Sachsen,Schöpstal,Eigenheimstandort Girbigsdorf Flur 5 Flurstück 88/18,Original §13b use documented directly,Unknown,Initial completion,1,2024-06-12,0,1
+P041,I45,Sachsen,Frohburg,An der Kirche,Original §13b use documented directly,Unknown,Initial completion,1,2024-12-12,0,1
+P042,I46,Sachsen,Struppen,Am Spitzbergweg,Original §13b use documented directly,Original initiation,Ordinary conversion,1,2024-06-04,1,1
+P043,I47,Sachsen,Drebach,Waldblick,Original §13b use documented directly,Unknown,Late screening,1,2025-10-09,0,1
+P044,I48,Sachsen,Lengenfeld,Rodewischer Straße,Original §13b use documented directly,Unknown,Alternative 34,1,2024-07-15,0,1
+P045,I49,Sachsen,Rosenthal-Bielatal,Ehemaliger Geflügelschlachthof Rosenthal,Original §13b use documented directly,Original initiation,Interior 13a route,1,2024-12-10,1,1
+P046,I50,Sachsen,Rosenthal-Bielatal,Am Eichberg,Original §13b use documented directly,Original initiation,Conversion,1,2024-12-10,1,1
+P047,I51,Bayern,Bergkirchen,Fuchsbergweg (BP/GOP 98),Candidate only,Unknown,Plan drawing,1,2024-12-10,0,1
+P048,I52,Bayern,Eching am Ammersee,Greifenberger Straße,Original §13b use documented directly,Unknown,Draft,1,2024-10-07,0,1
+P049,I53,Bayern,Harburg (Schwaben),Stadelfeld,Original §13b use documented directly,Original initiation,Legal effect,1,2024-11-01,0,1
+P050,I54,Bayern,Betzigau,Bachtelschreiner,Original §13b use documented directly,Unknown,Renewed exhibition,1,2026-10-08,1,1
+P051,I55,Bayern,Kleinsendelbach,Hofäcker,Candidate only,Unknown,Unknown,0,,0,0
+P052,I56,Bayern,Euerbach,Am Weihergraben II,Candidate only,Unknown,Unknown,0,,0,0
+P053,I57,Bayern,Erdweg,Siedlung Nr. 76 - Südlich der Winterstraße,Original §13b use documented directly,Unknown,Draft exhibition,1,2025-12-22,0,1
+P054,I58,Rheinland-Pfalz,Bad Neuenahr-Ahrweiler,Nördlich Großer Weg,Original §13b use documented directly,Unknown,Draft exhibition,1,2026-01-27,0,1
+P055,I59,Rheinland-Pfalz,Bitburg,Oberstraße (BP 109),Original §13b use documented directly,Unknown,Renewed exhibition,1,2025-07-10,0,1
+P056,I60,Rheinland-Pfalz,Preist,Bei der Kirch,Original §13b use documented directly,Original initiation,Draft exhibition,1,2026-07-20,0,1
+P057,I61,Rheinland-Pfalz,Schwabenheim an der Selz,Am Klostergarten,Original §13b use documented directly,Original initiation,Renewed exhibition,1,2026-03-23,0,1
+P058,I62,Hessen,Löhnberg,Am vordersten Schletsberg,Original §13b use documented directly,Unknown,Conversion,1,2025-09-04,0,1
+P059,I63,Nordrhein-Westfalen,Delbrück,Erweiterung Baugebiet Schafbreite (BP 133),Original §13b use documented directly,Unknown,Draft exhibition,1,2026-01-06,1,1
+P060,I64,Niedersachsen,Bassum,Am Jakobsberg (BP 2 74/16),Original §13b use documented directly,Unknown,Legal effect (retroactive),1,2024-10-01,1,1
+P061,I65,Rheinland-Pfalz,Gabsheim,Links den Zwanzig Morgen,Original §13b use documented directly,Original adoption and effect recorded,Supplementary consultation,1,2024-09-27,0,1
+P062,I66,Brandenburg,Prenzlau,E IV Wohnen am Seelübber See,Original §13b use documented directly,Unknown,Conversion,1,2024-03,0,1
+P063,I67,Schleswig-Holstein,Fockbek,B-Plan Nr. 53,Original §13b use documented directly,Original initiation,Draft approval,1,2025-07-17,0,1
+P064,I68,Schleswig-Holstein,Osterrade,B-Plan Nr. 2 Westbrookweg,Original §13b use documented directly,Unknown,Legal effect,1,2024-04-03,1,1
+P065,I69,Schleswig-Holstein,Schülp b. Nortorf,B-Plan Nr. 8 Börnkoppel,Original §13b use documented directly,Initiated; March 2023 public consultation,Legal effect,1,2025-02-01,1,1
+P066,I70,Mecklenburg-Vorpommern,Blankenberg,B-Plan Nr. 3 Am Strandweg,Candidate only,Unknown,Unknown,0,,0,0
+P067,I71,Sachsen-Anhalt,Freyburg (Unstrut),B-Plan Nr. 11 An den Gärten,Original §13b use documented directly,Unknown,Readoption,1,2024-08-20,0,1
+P068,I72,Saarland,Mettlach,1. Erweiterung Bornwies und am Bornweg M’Rein Bungert,Original §13b use documented directly,Initiated; conditional recommendation June 2023,Initial completion,1,2024-03-19,0,1
+P069,I73,Saarland,Ottweiler,Wohnbebauung Ende Ottweilerstraße,Candidate only,Unknown,Unknown,0,,0,0
+P070,I74,Baden-Württemberg,Hohentengen,Zwirgenäcker,Original §13b use documented directly,Unknown,Servicing started,1,2026-07-01,1,1
+P071,HE1,Hessen,Aarbergen,Daisbacher Weg,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P072,HE2,Hessen,Aarbergen,Auf Bach,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P073,HE3,Hessen,Abtsteinach,"2. Änderung ""Mackenheim""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P074,HE4,Hessen,Allendorf (Eder),"B-Plan Nr. 102 ""Auf dem Holleracker"" 6. Änderung",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P075,HE5,Hessen,Alsbach-Hähnlein,Nördlich der Spießgasse II,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P076,HE6,Hessen,Amöneburg,In den Trieschgärten,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P077,HE7,Hessen,Amöneburg,Bei der Schindkaute,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P078,HE8,Hessen,Aßlar,"Nr. 2.02 ""Auf dem Dommert""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P079,HE9,Hessen,Bad Hersfeld,"Nr. 3.4 ""Kalkobes -Am Berg""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P080,HE10,Hessen,Bad König,Am Gansbrunnen,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P081,HE11,Hessen,Bad Salzschlirf,"Nr. 20 ""Brückenstraße""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P082,HE12,Hessen,Bad Vilbel,Lehnfurther Weg,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P083,HE13,Hessen,Bad Wildungen,"Nr. 42 ""Stadtblick""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P084,HE14,Hessen,Bad Wildungen,"Nr. 46 ""Auf dem Hügel""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P085,HE15,Hessen,Bad Wildungen,"Nr. 5 ""An der Hebe""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P086,HE16,Hessen,Bad Zwesten,"Nr. 4 ""Hühnergarten 1. Änderung""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P087,HE17,Hessen,Battenberg (Eder),"Nr. 28 ""Am Burghain""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P088,HE18,Hessen,Bebra,"Nr. 35.3 ""Eichkoppe III""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P089,HE19,Hessen,Bischoffen,Hinter dem Bückling II,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P090,HE20,Hessen,Bischoffen,Über dem Salzweg,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P091,HE21,Hessen,Bischoffen,"3. Ä. ""Vor dem Edelborn/Mengeslappen""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P092,HE22,Hessen,Brachttal,Am Steinchesküppel/Kesselacker,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P093,HE23,Hessen,Brachttal,Erlenwiese,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P094,HE24,Hessen,Brensbach,Am Kirschberg,Original §13b use documented directly,Pending at inventory date; original publication recorded separately,Official publication,1,2025-01-10,0,0
+P095,HE25,Hessen,Bromskirchen (historical),Auf dem Meisensohl,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P096,HE26,Hessen,Burghaun,Nr. 20 Hünhan,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P097,HE27,Hessen,Burgwald,"Nr. 3 ""Feldstraße""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P098,HE28,Hessen,Bürstadt,"""Westlich der Wasserwerkstraße, BA IV"", 2. Änderung und Erweiterung",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P099,HE29,Hessen,Bürstadt,"Langgewann, BA I",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P100,HE30,Hessen,Buseck,Nr. 4.7 Rahberg II,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P101,HE31,Hessen,Buseck,Nr. 2-4Ä. Sudhang,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P102,HE32,Hessen,Buseck,Nr. 1.33 Hainerde 2. BA,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P103,HE33,Hessen,Buseck,Nr. 3.17 Dörfeldweg /Reiskirchner Straße,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P104,HE34,Hessen,Buseck,Nr. 1.35 Am Trais,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P105,HE35,Hessen,Buseck,Nr. 1.36 Am Trais unter dem Galgenberg,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P106,HE36,Hessen,Butzbach,Hinter der Mauer,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P107,HE37,Hessen,Butzbach,Am Weideweg / Am Römerberg,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P108,HE38,Hessen,Calden,"Nr. 25 ""Wohngebäude und Dentalpraxis Flugplatzstraße""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P109,HE39,Hessen,Calden,"Nr. 5 ""Bei den spitzen Höfen""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P110,HE40,Hessen,Calden,"Nr. 8 ""Vor dem Dorfe""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P111,HE41,Hessen,Calden,"Nr. 3 ""Über dem Kassler Wege""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P112,HE42,Hessen,Calden,"Nr. 26 ""Am Hang""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P113,HE43,Hessen,Calden,"Nr. 27 ""Kirchhöhe""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P114,HE44,Hessen,Calden,"Nr. 6 ""Teichfeld""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P115,HE45,Hessen,Cölbe,"Nr. 3.13 ""Auf der langen Mauer""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P116,HE46,Hessen,Diemelsee,"Nr. I/13 ""Im Reik""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P117,HE47,Hessen,Diemelsee,"Nr. XII/3 ""Hinter den Höfen""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P118,HE48,Hessen,Diemelsee,"Nr. XIII/3 ""Am Birk""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P119,HE49,Hessen,Dornburg,Eicholz,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P120,HE50,Hessen,Dornburg,"An der B54, 3. Änderung",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P121,HE51,Hessen,Dornburg,Frickhöferstraße,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P122,HE52,Hessen,Dreieich,"Nr. 3/19 ""Oberwiesen Sprendlingen""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P123,HE53,Hessen,Ebersburg,Rödchen,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P124,HE54,Hessen,Ebersburg,Hainzeller,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P125,HE55,Hessen,Ebersburg,Ziegelhütte II,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P126,HE56,Hessen,Ebersburg,Katzenacker II,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P127,HE57,Hessen,Ebsdorfergrund,Klosterpark,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P128,HE58,Hessen,Edermünde,"Nr. 6a ""Im Liedenbach/Berliner Straße""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P129,HE59,Hessen,Edertal,"Nr. 5 ""Zum Schützenhaus""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P130,HE60,Hessen,Ehringshausen,Chattenhöhe II,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P131,HE61,Hessen,Eichenzell,"Nr. 9 ""Auf der Eller""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P132,HE62,Hessen,Eichenzell,"Nr. 11 ""Östlicher Ortsausgang der Döllbachstraße""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P133,HE63,Hessen,Eschenburg,Am Nussbaum,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P134,HE64,Hessen,Espenau,Nr. 29,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P135,HE65,Hessen,Espenau,Nr. 28,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P136,HE66,Hessen,Flörsbachtal,Am Mühlberg,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P137,HE67,Hessen,Flörsbachtal,Am Wiesener Weg,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P138,HE68,Hessen,Florstadt,Goldbachstraße,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P139,HE69,Hessen,Frankenberg (Eder),"Nr. 09/7 ""Im Teichfeld""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P140,HE70,Hessen,Frankenberg (Eder),"Nr. 10/5 ""Am Apfelbaum""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P141,HE71,Hessen,Freiensteinau,Gemarkung Weidenau,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P142,HE72,Hessen,Freiensteinau,Gemarkung Salz,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P143,HE73,Hessen,Freigericht,"Nr. 3.11.0 ""Alte Lederfabrik""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P144,HE74,Hessen,Freigericht,"Nr. 3.14.0 ""Dermbach II""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P145,HE75,Hessen,Friedrichsdorf,"Nr. 227 ""Arrondierung Tannenmühlenweg""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P146,HE76,Hessen,Frielendorf,Die unteren Wehlinge,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P147,HE77,Hessen,Frielendorf,Vor dem Welchenrod,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P148,HE78,Hessen,Fritzlar,"Nr. 51 ""Geismarstraße 43""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P149,HE79,Hessen,Fronhausen,Hermes Garten,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P150,HE80,Hessen,Fronhausen,Egerstraße,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P151,HE81,Hessen,Fulda,"Nr. 9 ""Trätzhof -Im Hinterfeld""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P152,HE82,Hessen,Fuldatal,"Nr.35 ""Im Vogelsang/Rosenweg""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P153,HE83,Hessen,Fuldatal,"Nr. 36 ""Ratzwiese""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P154,HE84,Hessen,Fürth,An der Hammelbacher Straße,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P155,HE85,Hessen,Fürth,Hintere Inselstraße,Original §13b use documented directly,Pending by inventory reference date,Statutory adoption,1,2024-12-10,0,0
+P156,HE86,Hessen,Fürth,Unterhalb Gänsberg,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P157,HE87,Hessen,Fürth,In der Altwiese,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P158,HE88,Hessen,Fürth,Nördlich Rotenbergstraße,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P159,HE89,Hessen,Gersfeld (Rhön),Frankenweg,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P160,HE90,Hessen,Gersfeld (Rhön),Oberhalb Egon-Langheinrich-Straße,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P161,HE91,Hessen,Gersfeld (Rhön),Oberhalb Espenlaubstraße,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P162,HE92,Hessen,Gorxheimertal,Grundelbachweg,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P163,HE93,Hessen,Gorxheimertal,Erweiterung Steinacker Nord,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P164,HE94,Hessen,Grasellenbach,Fuchspfad,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P165,HE95,Hessen,Grasellenbach,Krumwies,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P166,HE96,Hessen,Grasellenbach,Hard/Weihwesel,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P167,HE97,Hessen,Greifenstein,Auf dem Hamelhaus,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P168,HE98,Hessen,Großalmerode,Im Wasengrund 45,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P169,HE99,Hessen,Groß-Gerau,Lessingstraße,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P170,HE100,Hessen,Groß-Umstadt,Buschweg,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P171,HE101,Hessen,Groß-Umstadt,Auf der Kirchhofsbeine,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P172,HE102,Hessen,Grünberg,Nr. 62,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P173,HE103,Hessen,Gudensberg,Hinter dem Hahn,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P174,HE104,Hessen,Guxhagen,"Nr. 5, ""OT Wollrode""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P175,HE105,Hessen,Hadamar,Westlich des Herzenbergweges,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P176,HE106,Hessen,Hadamar,Antoniushof,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P177,HE107,Hessen,Haiger,Östlich der Buchenstraße,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P178,HE108,Hessen,Haiger,Verlängerte Felsgartenstraße,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P179,HE109,Hessen,Haiger,Reuterweg,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P180,HE110,Hessen,Haiger,Scheid/Niedermühle,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P181,HE111,Hessen,Haiger,Fahler 3. Änderung,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P182,HE112,Hessen,Haiger,Heidwiese,Original §13b use documented directly,"Initiated; pending in the 2019 inventory; terminated December 14, 2022",Unknown,0,,1,1
+P183,HE113,Hessen,Haiger,Über dem Heimbelweg,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P184,HE114,Hessen,Hilders,"Nr. 17 ""Am Heiligenweg""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P185,HE115,Hessen,Hilders,"Nr. 3 ""Johannes-Golbach-Straße""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P186,HE116,Hessen,Hilders,"Nr.1 ""Stückacker""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P187,HE117,Hessen,Hilders,"Nr. 2 ""Reulbachswiesen-Süd""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P188,HE118,Hessen,Hofbieber,"Nr. 26 ""Speckacker""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P189,HE119,Hessen,Hofbieber,"Nr. 38 ""Bocksecke""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P190,HE120,Hessen,Hofbieber,"Nr. 40 ""Flächert""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P191,HE121,Hessen,Hofbieber,"Nr. 41 ""Röthe""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P192,HE122,Hessen,Hofbieber,"Nr. 34 a ""Rhönblick""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P193,HE123,Hessen,Hofgeismar,"Nr. 65 ""Kreuzstraße""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P194,HE124,Hessen,Hofgeismar,"Nr. 66 ""Stettiner Straße""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P195,HE125,Hessen,Hofheim am Taunus,"Nr. 132 ""Jungehag""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P196,HE126,Hessen,Hofheim am Taunus,"Nr. 147-1 ""Nordöstlich der oberen Taunusstraße""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P197,HE127,Hessen,Hohenahr,Hinter der Kirche,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P198,HE128,Hessen,Hohenahr,Berggärten III,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P199,HE129,Hessen,Hohenahr,Zu den neuen Wiesen,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P200,HE130,Hessen,Hohenahr,Eichenhardtsboden,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P201,HE131,Hessen,Hohenahr,Zimmermannsacker,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P202,HE132,Hessen,Hohenahr,Auf dem Kollenberg,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P203,HE133,Hessen,Hohenahr,Südlich der Bergstraße,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P204,HE134,Hessen,Homberg (Efze),Nr. 1/1,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P205,HE135,Hessen,Homberg (Efze),Nr. 8,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P206,HE136,Hessen,Hungen,OVAG-Strasse,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P207,HE137,Hessen,Hungen,Müllerweg-Stockwiesen,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P208,HE138,Hessen,Hünstetten,Verlängerte Brückenstraße,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P209,HE139,Hessen,Hünstetten,Waldstraße 11,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P210,HE140,Hessen,Hüttenberg,"2. Änderung ""Schwalbacher Straße""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P211,HE141,Hessen,Immenhausen,4. Änderung Nr. 5 Frettholz,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P212,HE142,Hessen,Kalbach,"Nr. 32a ""Ellerweg-Dozeroth""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P213,HE143,Hessen,Kalbach,"Nr.46 ""Bocksacker""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P214,HE144,Hessen,Karben,"Nr.237 ""Untergasse/Haingraben""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P215,HE145,Hessen,Kelkheim (Taunus),"Nr. 59/13 ""Westlich der Ruppertshainer Straße""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P216,HE146,Hessen,Kirchhain,"Nr. 7 ""Am Netzpfad""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P217,HE147,Hessen,Kirchhain,"Nr. 6 ""Bornäcker""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P218,HE148,Hessen,Kirchhain,"Nr. 8 ""Auf der Heide""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P219,HE149,Hessen,Kirchhain,"Nr. 9 ""Ziegeleistraße""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P220,HE150,Hessen,Körle,Mühlenfeld/Riesenrain,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P221,HE151,Hessen,Kriftel,"Nr.67 ""Vorm Zeilsberg""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P222,HE152,Hessen,Lahntal,Vor den Rödern I,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P223,HE153,Hessen,Lahntal,Sprinkelwiesen II,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P224,HE154,Hessen,Lahntal,Vor den Rödern,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P225,HE155,Hessen,Lautertal (Odenwald),Im alten Roth,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P226,HE156,Hessen,Leun,Nord-Ost,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P227,HE157,Hessen,Lich,"Nr. 6.9 ""Im Kirchboden -Teil II""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P228,HE158,Hessen,Lich,"Nr. 5.9 ""Klauseäcker""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P229,HE159,Hessen,Lindenfels,Die Bain,Original §13b use documented directly,Pending at inventory date; original initiation recorded,Conversion,1,2025-06-30,0,0
+P230,HE160,Hessen,Lindenfels,Teilstück Hohensteinstraße,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P231,HE161,Hessen,Lützelbach,Im Klingenacker IV,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P232,HE162,Hessen,Lützelbach,Maintalblick,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P233,HE163,Hessen,Meißner,Im Rothenbach,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P234,HE164,Hessen,Mengerskirchen,Wiesenweg 9,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P235,HE165,Hessen,Messel,Auf dem Wentzenrof II,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P236,HE166,Hessen,Messel,Roßdörfer Straße,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P237,HE167,Hessen,Messel,Markstraße,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P238,HE168,Hessen,Modautal,Schafwiesen,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P239,HE169,Hessen,Modautal,Am Geisberg,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P240,HE170,Hessen,Morschen,In den Gärten,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P241,HE171,Hessen,Morschen,Am Traubenland,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P242,HE172,Hessen,Mücke,Flensunger Hof II,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P243,HE173,Hessen,Mücke,Am Graben II,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P244,HE174,Hessen,Mühlheim am Main,"Nr. 83 ""Ehemaliges Gärtenereiglände""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P245,HE175,Hessen,Mühlheim am Main,"Nr. 88 ""Wohnen an den Rodauen""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P246,HE176,Hessen,Münzenberg,An der Gambacher Straße,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P247,HE177,Hessen,Münzenberg,In den Wintergerten,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P248,HE178,Hessen,Neu-Anspach,"""Am Inchenberg"" -Erweiterung",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P249,HE179,Hessen,Neuenstein,Am Sprengel,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P250,HE180,Hessen,Neuenstein,Feldwiese,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P251,HE181,Hessen,Nidderau,Gänseweide,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P252,HE182,Hessen,Nüsttal,Am Silgesberg,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P253,HE183,Hessen,Ober-Mörlen,"Nr. 14a ""Schießhütte II""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P254,HE184,Hessen,Oberursel (Taunus),"Nr. 248 ""Südlicher Kastanienweg""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P255,HE185,Hessen,Petersberg,"Nr. 62 ""Am Gehausküppel""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P256,HE186,Hessen,Poppenhausen (Wasserkuppe),Östliche Milseburgstraße,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P257,HE187,Hessen,Poppenhausen (Wasserkuppe),Maulkuppenstraße-2.BA,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P258,HE188,Hessen,Ranstadt,Die Niedergärten,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P259,HE189,Hessen,Rauschenberg,"Nr. 3 ""Vor der Luck""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P260,HE190,Hessen,Rauschenberg,"Nr. 5 ""In der Feldlücke""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P261,HE191,Hessen,Rauschenberg,"Nr. 9 ""Riedweg""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P262,HE192,Hessen,Rauschenberg,"Nr. 1 ""Auf der Höhe""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P263,HE193,Hessen,Riedstadt,Das kleine Feldchen,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P264,HE194,Hessen,Romrod,Am Büchnerweg,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P265,HE195,Hessen,Ronneburg,Weiherweg,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P266,HE196,Hessen,Schaafheim,Am Mischborn,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P267,HE197,Hessen,Schauenburg,"Nr. 69 ""Biergasse""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P268,HE198,Hessen,Schauenburg,"Nr. 67 ""Niedensteiner Straße""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P269,HE199,Hessen,Schauenburg,"Nr. 63 ""Reinhardtsstücke""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P270,HE200,Hessen,Schlangenbad,"Nr. 08 ""Schanzenberg""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P271,HE201,Hessen,Schmitten im Taunus,Im Boden,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P272,HE202,Hessen,Schöffengrund,Schöne Aussicht,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P273,HE203,Hessen,Schwalmstadt,"Nr. 35 ""Wohnpark an der Tennishalle""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P274,HE204,Hessen,Schwalmstadt,"Nr. 51 ""Altes Feld""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P275,HE205,Hessen,Schwalmstadt,"Nr. 37 ""In den Auewiesen""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P276,HE206,Hessen,Schwalmtal,Gartenstraße,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P277,HE207,Hessen,Sinn,Auf der Ebert,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P278,HE208,Hessen,Söhrewald,"Nr. 13 ""Sonnenhangweg""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P279,HE209,Hessen,Spangenberg,"Nr. 2 ""Dorfstraße""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P280,HE210,Hessen,Stadtallendorf,"Nr. 97 ""Am Holzweg""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P281,HE211,Hessen,Stadtallendorf,"Nr.100 ""Feldwiesen""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P282,HE212,Hessen,Staufenberg,Auf der Schautanz,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P283,HE213,Hessen,Staufenberg,"3.Änderung ""Auf dem Ruhstein""",Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P284,HE214,Hessen,Tann (Rhön),"Nr. 3 ""Unteres Rugland""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P285,HE215,Hessen,Taunusstein,An der Obergasse,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P286,HE216,Hessen,Vöhl,Kirchlotheim,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P287,HE217,Hessen,Vöhl,Zum Donnerholz,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P288,HE218,Hessen,Volkmarsen,Auf dem Randsbreiter Weg,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P289,HE219,Hessen,Wächtersbach,Steinacker Weg,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P290,HE220,Hessen,Wächtersbach,Goethestraße,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P291,HE221,Hessen,Wächtersbach,Gerhart-Hauptmann-Straße,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P292,HE222,Hessen,Waldbrunn (Westerwald),Friedhofstraße,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P293,HE223,Hessen,Waldbrunn (Westerwald),Hinter der Schulstraße,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P294,HE224,Hessen,Waldeck,"Nr. 12 ""Webaer Str.""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P295,HE225,Hessen,Wald-Michelbach,Eiterbachstraße,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P296,HE226,Hessen,Wald-Michelbach,Erweiterung Am Kocherbach,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P297,HE227,Hessen,Wald-Michelbach,Pfeifersacker,Original §13b use documented directly,Pending by inventory reference date,Market offer,1,2025-07-30,0,0
+P298,HE228,Hessen,Wald-Michelbach,An der Lannert,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P299,HE229,Hessen,Wald-Michelbach,Unterhalb Neckarstraße,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P300,HE230,Hessen,Wehrheim,Trieberg,Original §13b use documented directly,Completed by inventory reference date,Unknown,0,,0,0
+P301,HE231,Hessen,Weilburg,Adalfstraße,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P302,HE232,Hessen,Weilburg,Zum Birkenkopf,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P303,HE233,Hessen,Wettenberg,Nördliche Fohnbachstraße,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P304,HE234,Hessen,Wettenberg,Kattenbachweg,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P305,HE235,Hessen,Wetter (Hessen),Auf dem Mellnauer Höhlchen,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P306,HE236,Hessen,Wetzlar,"Nr.16 ""Am Johannisacker""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P307,HE237,Hessen,Wetzlar,"Nr. 201 ""Am Sturzkopf""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P308,HE238,Hessen,Willingshausen,Auf der Wolfskaute,Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P309,HE239,Hessen,Wolfhagen,"Nr. 75 ""Auf dem Anger""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P310,HE240,Hessen,Wolfhagen,"Nr. 76 ""Am Renthof""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P311,HE241,Hessen,Wolfhagen,"Nr. 77 ""Auf der Kohlstätt""",Original §13b use documented directly,Pending by inventory reference date,Unknown,0,,0,0
+P312,H111,Baden-Württemberg,Bermatingen,Hinterm Dorf III,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P313,H112,Baden-Württemberg,Bermatingen,In der Breite,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P314,H113,Baden-Württemberg,Deggenhausertal,Im Espen II,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P315,H114,Baden-Württemberg,Frickingen,Leustetten Süd-Ost,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P316,H115,Baden-Württemberg,Frickingen,Schwäppern,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P317,H116,Baden-Württemberg,Heiligenberg,Wassertal,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P318,H117,Baden-Württemberg,Heiligenberg,Sonnenhalde Steigen,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P319,H118,Baden-Württemberg,Kressbronn am Bodensee,Im Spitzgarten (Änderung und Erweiterung),Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P320,H119,Baden-Württemberg,Markdorf,Torkelhalden,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P321,H120,Baden-Württemberg,Owingen,Am Ortsbach,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P322,H121,Baden-Württemberg,Owingen,Hasenbühl Süd B+C,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P323,H122,Baden-Württemberg,Owingen,Kreuzstraße-Süd,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P324,H124,Baden-Württemberg,Tettnang,Ackermannsiedlung,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P325,H125,Baden-Württemberg,Tettnang,Herisesch V,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P326,H126,Baden-Württemberg,Tettnang,Hermannstraße Nord,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P327,H127,Baden-Württemberg,Tettnang,Hinter den Ranken,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P328,H128,Baden-Württemberg,Tettnang,Hoher Rain VIII,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P329,H129,Baden-Württemberg,Tettnang,Holzhäusern,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P330,H130,Baden-Württemberg,Tettnang,Korlehen III,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P331,H131,Baden-Württemberg,Tettnang,Krumbach II,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P332,H132,Baden-Württemberg,Tettnang,Tannau Nord,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P333,H133,Baden-Württemberg,Tettnang,Tannau Süd,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P334,H134,Baden-Württemberg,Tettnang,Vorderreute,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P335,H135,Baden-Württemberg,Tettnang,Winkeles(ch),Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P336,H136,Baden-Württemberg,Überlingen,Breitenwiesen Nord (Ernatsreute),Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P337,H137,Baden-Württemberg,Überlingen,Nesselwangen Süd,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P338,H138,Baden-Württemberg,Überlingen,Ernatsreuter Öschle 2 Erweiterung,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P339,H139,Baden-Württemberg,Überlingen,Lehen Ost (Bambergen),Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P340,H140,Baden-Württemberg,Uhldingen-Mühlhofen,Apfelberg,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P341,H141,Baden-Württemberg,Langenargen,Sägestraße Wanderweg,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P342,H142,Baden-Württemberg,Stetten,Untere Braite II,Original §13b use documented directly,Initiation or participation recorded in district §13b register,Unknown,0,,0,0
+P343,N01,Baden-Württemberg,Stegen,Nadelhof,Original §13b use documented directly,Original adoption,Allocation and servicing,1,2025-07,0,1
+P344,N02,Bayern,Schweitenkirchen,Aufham – Weiherfeld Nr. 69,Original §13b use documented directly,Original initiation,Repeal on agenda,1,2025-12-09,1,1
+P345,N03,Bayern,Schweitenkirchen,Aufham – Dorfanger Nr. 70,Original §13b use documented directly,Original initiation,Pre-emption resolution,1,2025-04-08,1,1
+P346,N04,Baden-Württemberg,Eberbach,Nr. 111 Ringenacker-Erweiterung,Original §13b use documented directly,Original initiation,Exhibition approved,1,2026-06-29,0,1
+P347,N05,Schleswig-Holstein,Kiel,994V Steinbrügge,Original §13b use documented directly,Unknown,Effective notice,1,2024-10-11,0,1
+P348,N06,Schleswig-Holstein,Lübeck,19.03.00 Niendorf / Holzkoppel,Original §13b use documented directly,Pending,Project forecast after legal effect,1,2025-12-18,1,1
+P349,N07,Schleswig-Holstein,Lübeck,23.27.00 Steinrader Damm / Schönböckener Hauptstraße,Original §13b use documented directly,Operative,Legal effect,1,2025-03-03,1,1
+P350,N08,Baden-Württemberg,Berkheim,An der Keltenschanze,Original §13b use documented directly,Unknown,Initial completion,1,2024-10-08,0,1
+P351,N09,Baden-Württemberg,Berkheim,Silcherstraße II,Original §13b use documented directly,Unknown,Initial completion,1,2024-10-08,0,1
+P352,N10,Baden-Württemberg,Bad Krozingen,Schmidtackern II,Original §13b use documented directly,Original adoption,Effective notice,1,2024-06-14,0,1
+P353,N11,Baden-Württemberg,Überlingen,Bergle-Erweiterung,Original §13b use documented directly,Unknown,Effective notice,1,2024-12-05,0,1
+P354,N12,Baden-Württemberg,Überlingen,Bruckfelder Straße – 1. Erweiterung,Original §13b use documented directly,Unknown,Draft exhibition,1,2024-04-10,0,1
+P355,N13,Bayern,Bad Endorf,"Nr. 49 Mauerkirchen II, 2. Änderung und Erweiterung",Original §13b use documented directly,Unknown,Draft,1,2024-09-10,0,1
+P356,N14,Nordrhein-Westfalen,Beckum,VE 10 Kirchfeld,Original §13b use documented directly,Operative,Effective notice,1,2024-06-24,1,1
+P357,N15,Baden-Württemberg,Konstanz,Marienweg,Original §13b use documented directly,Unknown,Readoption,1,2024-11-21,0,1
+P358,N16,Niedersachsen,Fresenburg,Nr. 34 Fresenburg – Düthe II,Original §13b use documented directly,Operative,Screening notice,1,2024-10-16,1,1
+P359,N17,Brandenburg,Märkische Heide/Markojska Góla,Wohnen am Groß Leuthener Weg,Original §13b use documented directly,Unknown,Draft,1,2024-02-14,0,1
+P360,N18,Baden-Württemberg,Höpfingen,Baumenäcker,Original §13b use documented directly,Unknown,Supplementary exhibition,1,2024,0,1
+P361,N19,Hessen,Schauenburg,Nr. 71 Emserhofer Straße Ost,Original §13b use documented directly,Unknown,Readoption,1,2024-12-12,0,1
+P362,N20,Hessen,Birkenau,Nordwestlich der Apfelstraße,Original §13b use documented directly,Pending,Draft,1,2024-05-15,0,1
+P363,N21,Hessen,Bad Nauheim,Am Holzberg,Original §13b use documented directly,Original adoption,Readoption reported,1,2024-11-26,0,1
+P364,N22,Rheinland-Pfalz,Oberbachheim,In den Krautstücker – Erweiterung,Original §13b use documented directly,Unknown,Readoption,1,2024-10-08,0,1
+P365,N23,Mecklenburg-Vorpommern,Dierhagen,Nr. 46 Klaasweg,Original §13b use documented directly,Unknown,Planning record,1,2024-10,0,1
+P366,N24,Baden-Württemberg,Boms,Litzelbach,Original §13b use documented directly,Unknown,Initial completion,1,2024-12-11,0,1
+P367,N25,Baden-Württemberg,Boms,Haggenmoos,Original §13b use documented directly,Unknown,Initial completion,1,2024-12-11,0,1
+P368,N26,Niedersachsen,Papenburg,Nr. 268 Nördlich Emdener Straße an der Aschendorfer Dever,Original §13b use documented directly,Operative,Screening notice,1,2024-03-19,1,1
+P369,N27,Nordrhein-Westfalen,Schermbeck,Nr. 55 Wohnbebauung Spechort,Original §13b use documented directly,Unknown,Supplementary notice,1,2024-10-09,1,1
+P370,N28,Rheinland-Pfalz,Volkesfeld,Am Riethel,Original §13b use documented directly,Unknown,Supplementary procedure,1,2024-01-18,0,1
+P371,N29,Rheinland-Pfalz,Mörsfeld,Im Flürchen – Erweiterung 1,Original §13b use documented directly,Unknown,Draft exhibition,1,2024-09-25,0,1
+P372,N30,Baden-Württemberg,Müllheim im Markgräflerland,An der Sandgrube,Original §13b use documented directly,Operative,Legal effect,1,2024-11-07,1,1
+P373,N31,Sachsen-Anhalt,Staßfurt,Nr. 65/22 Wohngebiet Magdeburg-Leipziger-Straße,Original §13b use documented directly,Operative,Environmental document,1,2024-05,0,1
+P374,N32,Bayern,Saulgrub,Ammergauer Straße Süd,Original §13b use documented directly,Unknown,Conversion,1,2024-03-07,0,1
+P375,N33,Nordrhein-Westfalen,Waldbröl,24 B Heidberg-Süd,Original §13b use documented directly,Original adoption,Unknown,0,,0,0
+P376,N34,Bayern,Dinkelsbühl,Schellenheckfeld Segringen,Intended route documented; legal stage disputed,Unknown,Repeal and conditional ordinary replanning,1,2025-10-22,1,1
+P377,N35,Baden-Württemberg,Schöntal,Brunnenäcker,Original §13b use documented directly,Original publication,Preservation claim,1,2025-07-24,0,0
+P378,N36,Baden-Württemberg,Schöntal,Hofäcker II,Original §13b use documented directly,Original publication,Preservation claim,1,2025-07-24,0,0
+P379,N37,Baden-Württemberg,Schöntal,Oberer Auweg III,Original §13b use documented directly,Unknown,Effective notice,1,2024-12-05,0,1
+P380,S1,Sachsen,Struppen,Ebenheit Nord,Original §13b use documented directly,Original initiation,Ordinary conversion,1,2024-06-04,1,1
+P381,S2,Sachsen,Struppen,Ebenheit Süd,Original §13b use documented directly,Original initiation,Agenda only,1,2024-06-04,1,1
+P382,S3,Sachsen,Struppen,Am Stangeberg,Original §13b use documented directly,Original initiation,Ordinary conversion,1,2024-06-04,1,1
+P383,S4,Sachsen,Struppen,Heckenweg,Original §13b use documented directly,Original initiation,Unknown,0,,1,1
+P384,S5,Sachsen,Struppen,Am Rittergut,Original §13b use documented directly,Original initiation,Ordinary conversion,1,2024-06-04,1,1
+P385,S6,Sachsen,Struppen,Westlicher Ortsrand Thürmsdorf,Original §13b use documented directly,Original initiation,Ordinary conversion,1,2024-06-04,1,1
+P386,R03,Sachsen,Rosenthal-Bielatal,Alte Tetschener Straße,Original §13b use documented directly,Original initiation,Conversion,1,2024-12-10,1,1
+P387,R04,Sachsen,Rosenthal-Bielatal,S-Kurve Pirnaer Straße Hermsdorf (Doktorberg),Original §13b use documented directly,Original initiation,Conversion,1,2024-12-10,1,1
+P388,R05,Sachsen,Rosenthal-Bielatal,Am Rosenthaler Bad,Original §13b use documented directly,Original initiation,Interior 13a route,1,2024-12-10,1,1
+P389,R08,Sachsen,Rosenthal-Bielatal,Förstereistraße,Original §13b use documented directly,Original initiation,Conversion,1,2024-12-10,1,1
+P390,R09,Sachsen,Rosenthal-Bielatal,Königsteiner Straße (gegenüber dem ehem. Geflügelschlachthof),Original §13b use documented directly,Original initiation,Conversion,1,2024-12-10,1,1
+P391,R10,Sachsen,Rosenthal-Bielatal,Schulstraße,Original §13b use documented directly,Original initiation,Conversion,1,2024-12-10,1,1
+P392,R11,Sachsen,Rosenthal-Bielatal,Vorwerkweg,Original §13b use documented directly,Original initiation,Conversion,1,2024-12-10,1,1
+P393,N39,Bayern,Pegnitz,Hainbronn/Biesselberg-West,Municipality links the project to the ruling; original legal basis uncertain,Original initiation,Reinitiation intended,1,2025,0,1
+P394,N40,Bayern,Pegnitz,Lückenschluss Am Arzberg Süd,Municipality links the project to the ruling; original legal basis uncertain,Original initiation,Consultation resumed,1,2024-11-27,0,0
+P395,N41,Niedersachsen,Westerwalsede,Nr. 9 Vor dem Hansmoor,Original §13b use documented directly,Original adoption,Post-ruling effect,1,2024-10-31,1,1
+P396,N42,Thüringen,Bad Langensalza,Am Homburger Weg,Original §13b use documented directly,Pending,Post-ruling adoption,1,2025-06-12,1,1
+P397,N43,Baden-Württemberg,Hohentengen,Eschleweg-Kornstraße II,Original §13b use documented directly,Unknown,Effective notice,1,2025-01-17,1,1
+P398,N44,Baden-Württemberg,Hohentengen,Halde (Eichen),Original §13b use documented directly,Unknown,Effective notice,1,2025-01-17,1,1
+P399,N45,Hessen,Fritzlar,"Nr. 4 Am Spateneisen (2. Bauabschnitt), Geismar",Original §13b use documented directly,Original initiation,Post-ruling effect,1,2026-01-23,1,1
+P400,N38,Brandenburg,Zossen,Südlicher Planweg,Original §13b use documented directly,Original initiation,Draft,1,2024-08-29,0,1
+P401,F01,Saarland,Mettlach,Wohngebiet Auf der Heide (Nohn),Original §13b use documented directly,Original initiation,Readjustment order 46,1,2026-03-31,1,1
+P402,F02,Brandenburg,Finsterwalde,Wohnbebauung Helenenstraße III,Original §13b use documented directly,Original initiation,Conversion,1,2026-04-29,0,1
+P403,F03,Niedersachsen,Lenne,Nr. 6 Zum Hackelberg,Original §13b use documented directly,Original initiation,Unknown,0,,0,0
+P404,F04,Niedersachsen,Walsrode,Nr. 131 Vor dem Balken II,Original §13b use documented directly,Unknown,Unknown,0,,0,0
+P405,F05,Niedersachsen,Niederlangen,"Nr. 32 Am Vogelpoel, Teil IV",Original §13b use documented directly,Unknown,Unknown,0,,0,0
+P406,F06,Nordrhein-Westfalen,Waldbröl,Nr. 115 (Ober-)Geilenkausen Nordwest,Original §13b use documented directly,Original adoption,Unknown,0,,0,0
+P407,F07,Rheinland-Pfalz,Minfeld,Saarstraße 6,Original §13b use documented directly,Original initiation,Unknown,0,,0,0
+P408,F08,Saarland,Tholey,"Wohngebiet östlich der Friedhofstraße, Bergweiler",Transitional procedure documented; original route uncertain,Unknown,Draft,1,2024-02-28,0,1
+P409,F09,Rheinland-Pfalz,Kausen,Im Boden,Original §13b use documented directly,Original initiation,Draft,1,2024-10,0,1
+P410,F10,Baden-Württemberg,Wolfegg,Galgengrüble 1 mit 16. Änderung Ortsgebiet Wolfegg,Original §13b use documented directly,Unknown,Readoption reported,1,2024-10-21,0,1
+P411,F11,Bayern,Bayerbach b.Ergoldsbach,Nr. 31 Feuchtener Feld,Original §13b use documented directly,Original initiation,Unknown,0,,0,0
+P412,F12,Bayern,Lindenberg i.Allgäu,Schwesternareal und 4. Änderung Mittlerer Nadenberg,Original §13b use documented directly,Unknown,Plan drawing,1,2024-11-07,0,1
+P413,F13,Bayern,Irschenberg,Nr. 27 Leitzachfeld,Participant attributes §13b use; original initiation uncertain,Unknown,Draft approval and consultation,1,2025-05-19,1,1
+P414,F14,Nordrhein-Westfalen,Legden,Westlich der Heeker Straße,Original §13b use documented directly,Unknown,Post-ruling effect,1,2025-06-20,1,1
+P415,F15,Baden-Württemberg,Mutlangen,Auäcker Ost,Secondary account only,Unknown,Unknown,0,,0,0
+P416,EXT-001,Schleswig-Holstein,Lübeck,09.13.00 Bornkamp / Schärenweg,Original §13b use documented directly,Adopted not promulgated,Post-ruling adoption report,1,2026-08-27,1,1
+P417,EXT-002,Schleswig-Holstein,Lübeck,11.03.00 Wulfsdorf / Karkfeld,Original §13b use documented directly,Pending,Administrative status report,1,2025-06-24,1,1
+P418,EXT-003,Schleswig-Holstein,Lübeck,26.05.00 Ehemaliger Bahnhof Schlutup / Konradstraße,Original §13b use documented directly,Pending,Administrative status report,1,2026-01-28,1,1
+P419,EXT-004,Schleswig-Holstein,Neumünster,185 Niebüller Straße / Schwarzer Weg,Original §13b use documented directly,Adopted,Supplementary procedure report,1,2024-11-13,0,1
+P420,EXT-005,Baden-Württemberg,Mengen,Bremer Straße,Original §13b use documented directly,Operative before ruling,Sales permissions resumption authorized,1,2023-10-23,1,1
+P421,EXT-006,Baden-Württemberg,Mengen,Beizkofer Straße,Original §13b use documented directly,Unknown,Municipal suspension report,1,2023-09-28,0,1
+P422,EXT-007,Baden-Württemberg,Mengen,Falkenweg (Rosna),Original §13b use documented directly,April 2021 agenda names Falkenweg extension; vote unverified,Post-ruling effect,1,2024-12-12,1,1
+P423,EXT-008,Baden-Württemberg,Mengen,Zeilstraße (Beuren),Original §13b use documented directly,Unknown,Post-ruling effect,1,2024-12-12,1,1
+P424,EXT-009,Baden-Württemberg,Mengen,Boid (Blochingen),Original §13b use documented directly,Unknown,Ordinary conversion,1,2024-11-26,1,1
+P425,EXT-010,Baden-Württemberg,Mengen,Nierlesbrunnen (Rulfingen),Original §13b use documented directly,April 2021 consultation agenda; vote unverified,Municipal suspension report,1,2023-09-28,0,1
+P426,EXT-011,Nordrhein-Westfalen,Dortmund,Ap 235 westlich Emschertal-Grundschule (Sölde),Original §13b use documented directly,Unknown,Post-ruling adoption report,1,2025-03-27,0,1
+P427,EXT-012,Bayern,Erding,239 östlich der Dorfstraße in Siglfing,Original §13b use documented directly,Pending,Legal effect documented,1,2026-03-03,0,1
+P428,EXT-013,Mecklenburg-Vorpommern,Laage,28 Einfamilienhäuser Diekhofer Chaussee,Original §13b use documented directly,Original draft approval,Screening notice,1,2024-11-01,1,1
+P429,EXT-014,Sachsen-Anhalt,Burg,"Am Deich, Schartau, 1. Änderung",Original §13b use documented directly,Original initiation,Ordinary conversion and consultation notice,1,2024-07-18,1,1
+P430,EXT-015,Rheinland-Pfalz,Fronhofen,Geissenbitzen,Original §13b use documented directly,Pending,Legal effect documented,1,2025-01-31,1,1
+P431,EXT-016,Rheinland-Pfalz,Gerolstein,Gerolstein-Nord IV – Sandborn,Original §13b use documented directly,Operative,Legal effect documented,1,2024-02-23,0,1
+P432,EXT-017,Rheinland-Pfalz,Waldalgesheim,Waldstraße IV,Original §13b use documented directly,Unknown,Post-ruling effect,1,2026-07-15,1,1
+P433,EXT-018,Rheinland-Pfalz,Taben-Rodt,Auf der Kalkkaul,Original §13b use documented directly,Unknown,Environmental assessment report,1,2024-12-17,0,1
+P434,EXT-019,Rheinland-Pfalz,Merzkirchen,Großwies II (Körrig),Original §13b use documented directly,Original initiation,Continuation reported,1,2024-06,0,1
+P435,EXT-020,Rheinland-Pfalz,Mittelhof,Kirchweg,Original §13b use documented directly,Pending,Legal effect documented,1,2024-08-15,1,1
+P436,EXT-021,Rheinland-Pfalz,Wincheringen,"Family Park – Auf Mont, Erweiterung Berliner Allee",Original §13b use documented directly,Original §13b procedure documented; final-version reasons,Unknown,0,,0,1
+P437,EXT-022,Rheinland-Pfalz,Merzkirchen,Deutschherren Acht II,Original §13b use documented directly,Original initiation,Unknown,0,,0,1
+P438,EXT-023,Rheinland-Pfalz,Freudenburg,Lungenacker,Original §13b use documented directly,Original initiation,Unknown,0,,0,1
+P439,EXT-024,Rheinland-Pfalz,Fisch,In der Laach,Original §13b use documented directly,Original initiation,Unknown,0,,0,1
+P440,EXT-025,Rheinland-Pfalz,Taben-Rodt,Im Bungert (Hamm),Official document index; original text uninspected,Unknown,Unknown,0,,0,0
+P441,EXT-026,Rheinland-Pfalz,Landau in der Pfalz,DH6 Alte Bahnhofstraße,Original §13b use documented directly,Ordinary initiation followed by section 13b conversion,Unknown,0,,0,1
+P442,EXT-027,Bayern,Schweitenkirchen,64 Güntersdorf – Am Schlossberg,Original §13b use documented directly,Initiated,Servicing planning report,1,2026,1,1
+P443,EXT-028,Bayern,Schweitenkirchen,68 Niederthann – Am alten Schulhaus,Original §13b use documented directly,Initiated,Post-ruling effect,1,2026-01-02,1,1
+P444,EXT-029,Bayern,Schweitenkirchen,65 Giegenhausen – St.-Marien-Weg,Earlier reference; original text uninspected,Unknown,Candidate successor effect,0,2025-05-20,1,1
+P445,MP01,Saarland,Mettlach,"Auf der Brück, 3. Änderung",Original §13b use documented directly,Initiated,Ordinary conversion with land selection,1,2025-09-10,1,1
+P446,MP02,Bayern,Schweitenkirchen,57.0 Dürnzhausen – St.-Georg-Straße,Original §13b use documented directly,Initiated,Unrelated amendment adoption,1,2026-10-20,1,1
+P447,MP03,Rheinland-Pfalz,Großmaischeid,In der Muhl,Original §13b use documented directly,"Ended before March 17, 2023",Pre-ruling land strategy report,0,2023-03-17,0,1
+P448,MP04,Rheinland-Pfalz,Großmaischeid,Burwiesenstraße,Original §13b use documented directly,"Adopted May 3, 2023; certified July 5",Sewer review before works award,1,2026-03-26,1,1
+P449,MP05,Rheinland-Pfalz,Großmaischeid,Zu den Auen,Original §13b use documented directly,"Continuation authorized by March 17, 2023",Ordinary conversion,1,2024-08-29,1,1
+P450,MP06,Rheinland-Pfalz,Großmaischeid,Dörnchen,Original §13b use documented directly,"Continuation authorized by March 17, 2023",Ordinary draft report,1,2024-08-15,0,1
+P451,MP07,Rheinland-Pfalz,Bottenbach,Auf Kälblingen,Original §13b use documented directly,Initiated,Draft approval early participation,1,2026-05-05,1,1
+P452,MP08,Rheinland-Pfalz,Langenlonsheim,Böhler Weg,Original §13b use documented directly,Initiated,Access design revision,1,2026-05-21,1,1
+P453,MP09,Rheinland-Pfalz,Waldalgesheim,Ober dem Banzweg (Genheim),Original §13b use documented directly,Unknown,Development endorsed in principle,1,2026-04-21,1,1
+P454,MP10,Rheinland-Pfalz,Niederzissen,Oben im Joch,Original §13b use documented directly,Adopted in 2021; unpublished,Servicing in approved budget,1,2026-01-26,1,1
+P455,MP11,Rheinland-Pfalz,Niederzissen,Bausenberg III,Original §13b use documented directly,Adopted document,Plots sold official report,1,2024-12-16,0,1
+P456,MP12,Rheinland-Pfalz,Döttesfeld,"Am Hölderstein, 1. Änderung und Erweiterung (Breitscheid)",Original §13b use documented directly,Unknown,Project terminated,1,2025-05-06,1,1
+P457,MP13,Mecklenburg-Vorpommern,Bollewick,03 Wohnhaus Röbeler Straße,Original §13b use documented directly,Adopted,Post-ruling effect,1,2024-11-10,1,1
+P458,MP14,Sachsen-Anhalt,Oschersleben (Bode),07/2022 Wohngebiet Weststraße,Original §13b use documented directly,Unknown,Ordinary conversion report,1,2024-08-27,0,1
+P459,MP15,Rheinland-Pfalz,Morbach,Hinter St. Cuno (Morscheid-Riedenburg),Original §13b use documented directly,Unknown,Unknown,0,,0,0
+P460,MP16,Rheinland-Pfalz,Morbach,XVIII Auf dem Anfeldchen,Original §13b use documented directly,Unknown,Unknown,0,,0,0
+P461,MP17,Rheinland-Pfalz,Kleinmaischeid,Vor dem Löh II,Original §13b use documented directly,Unknown,Draft consultation resolution,1,2024-10-17,1,1
+P462,MP18,Rheinland-Pfalz,Buchholz (Westerwald),"Aufm Stumpeich, 3. Änderung und Erweiterung",Original §13b use documented directly,Original initiation,Draft consultation resolution report,1,2024-07-31,1,1
+P463,MP19,Rheinland-Pfalz,Heuchelheim-Klingen,Östliche Lindenstraße,Original §13b use documented directly,Unknown,Draft continuation 215a report,1,2024-07-22,0,1
+P464,MP20,Rheinland-Pfalz,Ötzingen,"Haide II, 2. Änderung und Erweiterung (Sainerholz)",Original §13b use documented directly,Operative reported,Ordinary supplementary procedure report,1,2024-10,0,1
+P465,MP21,Rheinland-Pfalz,Hohenleimbach,Eichertblick II,Original §13b use documented directly,Unknown,Unknown,0,,0,0
+P466,MP22,Rheinland-Pfalz,Wincheringen,Seniorenwohnpark mit Neubaugebiet Helfanter Straße,Original §13b use documented directly,Unknown,Unknown,0,,0,0
+P467,MP23,Rheinland-Pfalz,Baar,"Der Stroht, 2. Änderung und Erweiterung",Original §13b use documented directly,Unknown,Unknown,0,,0,0
+P468,MP24,Rheinland-Pfalz,Kottenheim,"In der Rutschbach, 2. Änderung und Erweiterung",Draft heading cites §13b; original and current routes uncertain,Unknown,Unknown,0,,0,0
+P469,MP25,Rheinland-Pfalz,Kleinsteinhausen,Auf dem alten Feld,Original §13b use documented directly,Unknown,Unknown,0,,0,0
+P470,MP26,Rheinland-Pfalz,Köngernheim,Köngernheim Ost,Original §13b use documented directly,Unknown,Ordinary restart report,1,2025-02,0,1
+P471,MP27,Rheinland-Pfalz,Dörth,Am Gilgenhöchst,Original §13b use documented directly,Unknown,Post-ruling adoption,1,2024-12-11,0,1
+P472,MP28,Rheinland-Pfalz,Brenk,Auf der Kehr unter dem Weg,Original §13b use documented directly,Unknown,Post-ruling adoption,1,2024-12-04,1,1
+P473,MP29,Rheinland-Pfalz,Kollig,Im Kehr,Original §13b use documented directly,Unknown,FNP correction,1,2024-12-03,1,1
+P474,MP30,Rheinland-Pfalz,Kollig,Im Dorf,Original §13b use documented directly,Unknown,FNP correction,1,2024-12-03,1,1
+P475,MP31,Rheinland-Pfalz,Polch,Ehemalige Grube Margareta (Nettesürsch),Original §13b use documented directly,Unknown,FNP correction,1,2024-12-03,1,1
+P476,MP32,Rheinland-Pfalz,Dellfeld,Huberhof II,Original §13b use documented directly,"Initiated September 6, 2022",Application consultation 34 3b,1,2026-03-23,1,1
+P477,MP33,Rheinland-Pfalz,Koblenz,333 Rosenbornstraße / Wolkener Straße,Proposed §13b route; initiation uncertain,Unknown,Unknown,0,,0,0
+P478,MP34,Brandenburg,Angermünde,Schmargendorfer Weg,Original §13b use documented directly,Unknown,Ordinary conversion report,1,2023-12-13,0,1
+P479,MP35,Sachsen-Anhalt,Lützen,Wohngebiet Starsiedel Erlenweg,Original §13b use documented directly,Operative reported,Municipal marketing notice,1,2025-05-12,0,1
+P480,S7,Sachsen,Struppen,Am Schloss,Original §13b use documented directly,Original initiation,Effective notice,1,2024-11-29,1,1

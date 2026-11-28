@@ -1,0 +1,50 @@
+{
+  "candidates": 480,
+  "explicit_original": 458,
+  "with_later_records": 170,
+  "case_matrix": 174,
+  "observations": 430,
+  "observations_on_named_plans": 423,
+  "resource_records": 90,
+  "financial_observations": 10,
+  "comparative_sites": 34,
+  "site_subject_histories": 37,
+  "municipalities": 7,
+  "states_in_comparison": 6,
+  "site_specific_affirmative": 27,
+  "explicit_land_obstacles": 7,
+  "within_frame_obstacles": 4,
+  "complete_act_sites": 28,
+  "intervals": [
+    28,
+    2,
+    30.0,
+    575
+  ],
+  "burwiesenstrasse_days": 643,
+  "gross_engineering_award_eur": 21201.47,
+  "steinrader_north": [
+    45,
+    28.89
+  ],
+  "steinrader_all": [
+    49,
+    26.53
+  ],
+  "burwiesenstrasse_broader_continuation": 3,
+  "explicit_municipal_budget_condition_struppen": 1,
+  "owner_financing_retained_struppen": 4,
+  "agreement_advanced_struppen": 1,
+  "later_terms_unconfirmed_struppen": 2,
+  "data_s1_results_verified": 216,
+  "bornkamp_expenses": {
+    "item_sum_eur": "42972.99",
+    "later_approximate_total_eur": "75000",
+    "approximate_change_thousand_eur": 32,
+    "quota_examples_2023_and_2026": [
+      39,
+      84,
+      105
+    ]
+  }
+}

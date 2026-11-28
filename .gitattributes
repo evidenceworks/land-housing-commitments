@@ -1,0 +1,3 @@
+* text=auto eol=lf
+*.csv -text
+*.sha256 text eol=lf

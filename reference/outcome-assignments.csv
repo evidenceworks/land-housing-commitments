@@ -1,0 +1,55 @@
+Bornkamp,Karkfeld,Schlutup,Weight,Adoption,Effect,Difference
+1,0,0,Plans,3,2,1
+1,0,0,Planned dwellings,430,81,349
+1,0,0,City affordability category,23,23,0
+1,0,1,Plans,4,2,2
+1,0,1,Planned dwellings,481,81,400
+1,0,1,City affordability category,34,23,11
+1,0,2,Plans,4,3,1
+1,0,2,Planned dwellings,481,132,349
+1,0,2,City affordability category,34,34,0
+1,1,0,Plans,4,2,2
+1,1,0,Planned dwellings,453,81,372
+1,1,0,City affordability category,31,23,8
+1,1,1,Plans,5,2,3
+1,1,1,Planned dwellings,504,81,423
+1,1,1,City affordability category,42,23,19
+1,1,2,Plans,5,3,2
+1,1,2,Planned dwellings,504,132,372
+1,1,2,City affordability category,42,34,8
+1,2,0,Plans,4,3,1
+1,2,0,Planned dwellings,453,104,349
+1,2,0,City affordability category,31,31,0
+1,2,1,Plans,5,3,2
+1,2,1,Planned dwellings,504,104,400
+1,2,1,City affordability category,42,31,11
+1,2,2,Plans,5,4,1
+1,2,2,Planned dwellings,504,155,349
+1,2,2,City affordability category,42,42,0
+2,0,0,Plans,3,3,0
+2,0,0,Planned dwellings,430,430,0
+2,0,0,City affordability category,23,23,0
+2,0,1,Plans,4,3,1
+2,0,1,Planned dwellings,481,430,51
+2,0,1,City affordability category,34,23,11
+2,0,2,Plans,4,4,0
+2,0,2,Planned dwellings,481,481,0
+2,0,2,City affordability category,34,34,0
+2,1,0,Plans,4,3,1
+2,1,0,Planned dwellings,453,430,23
+2,1,0,City affordability category,31,23,8
+2,1,1,Plans,5,3,2
+2,1,1,Planned dwellings,504,430,74
+2,1,1,City affordability category,42,23,19
+2,1,2,Plans,5,4,1
+2,1,2,Planned dwellings,504,481,23
+2,1,2,City affordability category,42,34,8
+2,2,0,Plans,4,4,0
+2,2,0,Planned dwellings,453,453,0
+2,2,0,City affordability category,31,31,0
+2,2,1,Plans,5,4,1
+2,2,1,Planned dwellings,504,453,51
+2,2,1,City affordability category,42,31,11
+2,2,2,Plans,5,5,0
+2,2,2,Planned dwellings,504,504,0
+2,2,2,City affordability category,42,42,0

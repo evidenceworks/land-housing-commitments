@@ -1,0 +1,40 @@
+Plan or comparison ID,Case key,Municipality,Group,Plan,Category,Eligible in principal group (1/0),Continued (1/0),Adopted (1/0),Effect (1/0),Group source ID / URL,Identity or scope qualification,Event IDs
+P348,N06,Lübeck,Lübeck,19.03.00 Niendorf / Holzkoppel,Enumerated,1,1,1,1,S120,,EV0026 | EV0027 | EV0028 | MEV0001 | MEV0007 | DE002 | DE004 | DE006 | DE025
+P349,N07,Lübeck,Lübeck,23.27.00 Steinrader Damm / Schönböckener Hauptstraße,Enumerated,1,1,1,1,S120,,EV0029 | MEV0002 | MEV0009 | MEV0010 | MEV0011 | DE003 | DE005 | DE007 | DE009 | DE010 | DE011 | DE012
+P416,EXT-001,Lübeck,Lübeck,09.13.00 Bornkamp / Schärenweg,Enumerated,1,1,1,0,S120,,MEV0003 | MEV0012 | MEV0091 | MEV0092 | MEV0093 | MEV0094 | MEV0095 | MEV0096 | MEV0097
+P417,EXT-002,Lübeck,Lübeck,11.03.00 Wulfsdorf / Karkfeld,Enumerated,1,1,0,0,S120,,MEV0004 | VEV0048
+P418,EXT-003,Lübeck,Lübeck,26.05.00 Ehemaliger Bahnhof Schlutup / Konradstraße,Enumerated,1,1,0,0,S120,,MEV0005 | VEV0047 | VEV0049
+P420,EXT-005,Mengen,Mengen,Bremer Straße,Enumerated,1,1,0,0,S190,,MEV0013 | MEV0019
+P421,EXT-006,Mengen,Mengen,Beizkofer Straße,Enumerated,1,0,0,0,S190,,MEV0014
+P422,EXT-007,Mengen,Mengen,Falkenweg (Rosna),Enumerated,1,1,1,1,S190,Abbreviated original name; successor linkage tested separately,MEV0015 | MEV0023 | MEV0024
+P423,EXT-008,Mengen,Mengen,Zeilstraße (Beuren),Enumerated,1,1,1,1,S190,,MEV0016 | MEV0021 | MEV0022
+P424,EXT-009,Mengen,Mengen,Boid (Blochingen),Enumerated,1,1,0,0,S190,,MEV0017 | MEV0020
+P425,EXT-010,Mengen,Mengen,Nierlesbrunnen (Rulfingen),Enumerated,1,0,0,0,S190,,MEV0018
+P042,I46,Struppen,Struppen,Am Spitzbergweg,Enumerated,1,1,0,0,S154,,EV0102 | EV0103
+P380,S1,Struppen,Struppen,Ebenheit Nord,Enumerated,1,1,0,0,S154,,EV0104 | EV0105
+P381,S2,Struppen,Struppen,Ebenheit Süd,Enumerated,1,0,0,0,S154,,EV0106 | EV0107
+P382,S3,Struppen,Struppen,Am Stangeberg,Enumerated,1,1,0,0,S154,,EV0108 | EV0109
+P383,S4,Struppen,Struppen,Heckenweg,Enumerated,1,0,0,0,S154,,EV0110
+P384,S5,Struppen,Struppen,Am Rittergut,Enumerated,1,1,0,0,S154,,EV0111 | EV0112
+P385,S6,Struppen,Struppen,Westlicher Ortsrand Thürmsdorf,Enumerated,1,1,0,0,S154,,EV0113 | EV0114
+P447,MP03,Großmaischeid,Großmaischeid,In der Muhl,Enumerated,0,0,0,0,S206,,MEV0039 | MEV0043
+P448,MP04,Großmaischeid,Großmaischeid,Burwiesenstraße,Enumerated,1,0,0,0,S206,,MEV0040 | DE013 | DE014 | DE015 | DE016 | DE017
+P449,MP05,Großmaischeid,Großmaischeid,Zu den Auen,Enumerated,1,1,0,0,S206,,MEV0041 | MEV0044
+P450,MP06,Großmaischeid,Großmaischeid,Dörnchen,Enumerated,1,1,0,0,S206,,MEV0042 | MEV0045
+P344,N02,Schweitenkirchen,Schweitenkirchen agenda five,Aufham – Weiherfeld Nr. 69,Selected comparison,,1,0,0,S141,Ordinary conversion documented; subsequent pause,EV0006 | EV0007 | EV0008 | EV0009 | EV0010 | EV0011 | EV0012 | EV0013 | EV0014
+P345,N03,Schweitenkirchen,Schweitenkirchen agenda five,Aufham – Dorfanger Nr. 70,Selected comparison,,0,0,0,S142,Original initiation revoked; continuation unconfirmed,EV0015 | EV0016 | EV0017
+P442,EXT-027,Schweitenkirchen,Schweitenkirchen agenda five,64 Güntersdorf – Am Schlossberg,Selected comparison,,1,0,0,S213,Ordinary conversion documented,MEV0025 | MEV0031
+P443,EXT-028,Schweitenkirchen,Schweitenkirchen agenda five,68 Niederthann – Am alten Schulhaus,Selected comparison,,1,1,1,S223,Linked adoption and legal effect documented,MEV0026 | MEV0027 | MEV0028 | MEV0029 | MEV0030
+P444,EXT-029,Schweitenkirchen,Schweitenkirchen agenda five,65 Giegenhausen – St.-Marien-Weg,Selected comparison,,0,0,0,S200,Uncertain successor: ordinance No. 19 adds one to each milestone if linked,MEV0032
+P446,MP02,Schweitenkirchen,Schweitenkirchen independent addition,57.0 Dürnzhausen – St.-Georg-Straße,Selected comparison,,,,,S207,,MEV0033 | MEV0034
+P401,F01,Mettlach,Mettlach selected three,Wohngebiet Auf der Heide (Nohn),Selected comparison,,,,,S124,,EV0194 | EV0195 | EV0196 | EV0197 | MEV0035
+P445,MP01,Mettlach,Mettlach selected three,"Auf der Brück, 3. Änderung",Selected comparison,,,,,S178,,MEV0036
+P068,I72,Mettlach,Mettlach selected three,1. Erweiterung Bornwies und am Bornweg M’Rein Bungert,Selected comparison,,,,,S123,,EV0101
+P454,MP10,Niederzissen,Niederzissen selected two,Oben im Joch,Selected comparison,,,,,S194,,MEV0051 | MEV0052 | DE024 | DE030 | DE031
+P455,MP11,Niederzissen,Niederzissen selected two,Bausenberg III,Selected comparison,,,,,S221,,MEV0053
+C01,I10,Sulzemoos,Judicial comparison,Badfeld,Comparison only,,,,,https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2025-N-25627,Judicial comparison; original §13b route uncertain; outside named-plan totals; outcome depends on challenged version and admissibility,EV0185
+C02,I11,Sulzemoos,Judicial comparison,Am Weiherweg,Comparison only,,,,,https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2025-N-25628,Judicial comparison; original §13b route uncertain; outside named-plan totals; outcome depends on challenged version and admissibility,EV0186
+C03,I12,Redacted municipality in 1 N 24.835,Judicial comparison,"Bebauungsplan Nr. … „M … …, ehemalige Gärtnerei“ (court-anonymized)",Comparison only,,,,,https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2026-N-18191?hl=true,Judicial comparison; court-anonymized; outside named-plan totals; outcome depends on challenged version and admissibility,EV0157
+C04,I13,Redacted municipality in 1 N 21.1464,Judicial comparison,H... (redacted by court),Comparison only,,,,,https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2025-N-18838?hl=true,Judicial comparison; court-anonymized; outside named-plan totals; outcome depends on challenged version and admissibility,EV0182 | EV0183 | EV0184
+C05,JNW,Redacted municipality in 7 D 94/23.NE,Judicial comparison,"Nr. 000 M.-V., Q. (redacted)",Comparison only,,,,,https://nrwe.justiz.nrw.de/pdfdownload/downloadEntscheidung.php?entscheidung=%2Fnrwe%2Fovgs%2Fovg_nrw%2Fj2025%2F7_D_94_23_NE_Urteil_20250205.html,Judicial comparison; court-anonymized; outside named-plan totals; outcome depends on challenged version and admissibility,EV0158
+P480,S7,Struppen,Struppen,Am Schloss,Enumerated,1,1,1,1,S154,"Resolution 73-13/22 is the first of eight consecutive housing-plan initiations, resolutions 73–80, adopted on December 13, 2022",VEV0011 | VEV0012 | VEV0013 | VEV0014 | VEV0015 | VEV0016
