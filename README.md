@@ -4,7 +4,7 @@ Data and code for a comparison of municipal land and housing commitments followi
 
 ## Reproduce
 
-[Open in Colab](https://colab.research.google.com/github/evidenceworks/land-housing-commitments/blob/v1.0.0/notebooks/reproduce.ipynb) and run all cells. The notebook verifies the analytical files, reproduces 216 results and exports `housing-results.zip` containing five result files.
+[Open in Colab](https://colab.research.google.com/github/evidenceworks/land-housing-commitments/blob/main/notebooks/reproduce.ipynb) and run all cells. The notebook verifies the analytical files, reproduces 216 results and exports `housing-results.zip` containing five result files.
 
 For a local checkout, run `python code/reproduce.py --out results` with Python 3.9 or later. The calculation uses the standard library.
 
